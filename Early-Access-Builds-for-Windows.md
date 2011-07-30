@@ -4,7 +4,7 @@
 
 Date: 30 July 2011
 
-[Download](http://www.multiupload.com/S67EDHIXU5) (This build tested on both Windows XP and Windows 7)
+[Download](http://www.multiupload.com/S67EDHIXU5) (Tested on both Windows XP and Windows 7)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.3</font>** libs.
 
