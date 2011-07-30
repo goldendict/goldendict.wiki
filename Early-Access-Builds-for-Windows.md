@@ -1,10 +1,10 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
-## **GoldenDict 1.0.1-144-ga815716**
+## **GoldenDict 1.0.1-145-gc5693df**
 
 Date: 30 July 2011
 
-[Download](http://www.multiupload.com/C42YRGO111) (<font color=#FF0000>This build doesn't work on Windows XP, the problem is under investigation.</font>)
+[Download](http://www.multiupload.com/S67EDHIXU5) (This build tested on both Windows XP and Windows 7)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.3</font>** libs.
 
