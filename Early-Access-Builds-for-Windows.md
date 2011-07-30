@@ -1,10 +1,10 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
-## **GoldenDict 1.0.1-142-g7d2b6f5**
+## **GoldenDict 1.0.1-144-ga815716**
 
 Date: 30 July 2011
 
-[Download](http://www.multiupload.com/SFUI1SBAMQ)
+[Download](http://www.multiupload.com/C42YRGO111)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.3</font>** libs.
 
