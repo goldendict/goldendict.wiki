@@ -2,9 +2,9 @@
 
 ## **GoldenDict 1.0.1-145-gc5693df**
 
-Date: 30 July 2011
+Date: ***1 September 2011*** (***<font color=#FF0000>updated</font>*** version that fixes crashes on Windows when online dictionaries are used)
 
-[Download](http://www.multiupload.com/S67EDHIXU5) (Tested on both Windows XP and Windows 7)
+[Download](http://www.multiupload.com/KFQHG2J3FF) (Tested on both Windows XP and Windows 7)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.3</font>** libs.
 
