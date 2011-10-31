@@ -43,7 +43,7 @@ Detailed lists of changes is [here](https://github.com/goldendict/goldendict/com
 
 Most interesting changes (since the previous EA build):
 
-* Scan Pupup now works on IE9! (Enable ScanPopup extra technologies in Advanced options tab!).
+* Scan Popup now works on IE9! (Enable ScanPopup extra technologies in Advanced options tab!).
 * New menu item: Help -> Configuration Folder.
 * Menubar can be hidden with Ctrl+M shortuct now.
 * Hide single tab option is implemented.
