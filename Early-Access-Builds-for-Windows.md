@@ -1,5 +1,36 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-182-g1d399aa**
+
+Date: ***30 October 2011*** 
+
+[Download](http://www.mediafire.com/download.php?a10z4984rmt5e59)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Compiled with QT 4.7.4
+* Update Argentinian Spanish translation
+* Fix English lines and translations that depend on them
+* Fix sync between currently active article and the "found in dictionaries" pane for web dictionaries
+* Clicking on "...." in the article view's context menu opens the Results Navigation Pane (if closed and is not popup window), focuses on the next dictionary entry on it and scrolls to the next dictionary in the article view. If user is using the popup window it just scrolls to the next dictionary
+* Fix problem with the initial empty untitled page having garbled encoding (affecting the translated page title)
+* Regression: Fix "can't go up/down the list of suggestions" bug introduced while fixing "sync between currently active article and the 'found in dictionaries' pane for web dictionaries" bug. See other focusReasons at http://doc.qt.nokia.com/4.7-snapshot/qt.html#FocusReason-enum
+* Use file names in UTF-8
+* Scan libraries: fix long strings handling
+* Slovak translation by zdenop
+* Fix Wikipedia images loading
+* Use "%APPDATA%" instead of "Application Data" for home folder
+* Add check for existence of "Application Data/GoldenDict" folder in user home folder
+
+**Note:**
+If you need a portable version, just create a subdir `portable` in the GoldenDict installation directory.
+
+Please test and report any found errors/problems in our [issue tracker](https://github.com/goldendict/goldendict/issues).
+
 ## **GoldenDict 1.0.1-145-gc5693df**
 
 Date: ***1 September 2011*** (***<font color=#FF0000>updated</font>*** version that fixes crashes on Windows when online dictionaries are used)
