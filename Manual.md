@@ -1,2 +1,2 @@
-# - Make only one dictionary enabled
+# Make only one dictionary enabled
 Ctrl+leftclick on a needed dictionary on dictionary bar. It will disable all dictionaries except the needed one. To enable all dictionaries again, Ctrl+leftclick on the dictionary again.
