@@ -1,5 +1,33 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-198-ge0d21d6**
+
+Date: ***23 December 2011*** 
+
+[Download](http://www.mediafire.com/download.php?yabo5at7pv682q4)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Add Turkish translation
+* Add button to scan popup window to send translated word into main window
+* Add option to use main window instead of scan popup window
+* Add translation of the word from command line
+* Update Russian translation
+* Fix hotkeys registration under Windows
+* Update Lithuanian translation
+* Fix some crashes in scan libraries
+* Update Brazilian Portuguese translation by MCHAL
+* Fix multithread exception handling
+
+**Note:**
+If you need a portable version, just create a subdir `portable` in the GoldenDict installation directory.
+
+Please test and report any found errors/problems in our [issue tracker](https://github.com/goldendict/goldendict/issues).
+
 ## **GoldenDict 1.0.1-182-g1d399aa**
 
 Date: ***30 October 2011*** 
