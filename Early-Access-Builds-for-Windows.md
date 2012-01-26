@@ -1,5 +1,26 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-210-gfb179ac**
+
+Date: ***26 January 2012*** 
+
+[Download](http://www.mediafire.com/download.php?e1191fbeqf6rl9u)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.7.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* XDXF dictionaries format support
+* ScanPopup in 64-bit applications
+* Ignore empty lines between the list of headwords in Dsl files, as that's what Lingvo does as well.
+* Fix a problem with zip archive indexing where files with similar names could clash.
+* Fix wiki's audio playing
+* Correct some check condition in scan libraries. Fix issue #66.
+* Add Bolivian Spanish translation by Amos Batto
+* Add Quechua translation by Amos Batto. Add Wiphala flag for Aymara and Quechua.
+
 ## **GoldenDict 1.0.1-198-ge0d21d6**
 
 Date: ***23 December 2011*** 
