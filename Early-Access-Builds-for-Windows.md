@@ -1,5 +1,24 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-223-g81ee55a**
+
+Date: ***10 February 2012*** 
+
+[Download](http://www.mediafire.com/download.php?uu4s6c6b1ml97rk)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Compiled with QT 4.8.0                                                       
+* Support for Aard dictionaries (aar-html)                                     
+* Support for Sdict dictionaries                                               
+* Update Polish translation                                                    
+* Support images and sounds in xdxf dictionaries                               
+* Fix article count and dictionary languages presentation for xdxf dictionaries
+
 ## **GoldenDict 1.0.1-210-gfb179ac**
 
 Date: ***26 January 2012*** 
