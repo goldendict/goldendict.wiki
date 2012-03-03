@@ -1,5 +1,28 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-239-gc81e6ca**
+
+Date: ***3 March 2012*** 
+
+[Download](http://www.mediafire.com/download.php?f3dk1dgx1csqqvd)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Avoid bug with tabs in Qt 4.8.0
+* Large search history
+* Export history to file
+* Update Russian translation
+* Update Lithuanian translation
+* New Spanish from Spain translation
+* Update Brazilian Portuguese translation
+* Update Italian translation
+* Support for images in Stardict dictionaries
+* Support user icons for Stardict dictionaries
+
 ## **GoldenDict 1.0.1-223-g81ee55a**
 
 Date: ***10 February 2012*** 
