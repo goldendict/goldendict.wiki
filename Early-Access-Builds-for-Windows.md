@@ -1,5 +1,27 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-271-geaa62e6**
+
+Date: ***19 July 2012*** 
+
+[Download](http://www.mediafire.com/download.php?2bv288g16ty56tg)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Compiled with QT 4.8.1
+* Update Turkish translation
+* Update Argentinian Spanish translation
+* Update Russian translation
+* Update Simplified Chinese translation
+* Tajik Language Support
+* MRU tab switching
+* Scan Popup now worked with ConEmu console emulator
+* Workaround for CJK Extension B characters handling in QString::toUcs4(). Fix issue #107.
+
 ## **GoldenDict 1.0.1-239-gc81e6ca**
 
 Date: ***3 March 2012*** 
