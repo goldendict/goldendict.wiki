@@ -1,5 +1,29 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-289-g0da4b83**
+
+Date: ***09 September 2012*** 
+
+[Download](http://www.mediafire.com/download.php?r9i4brt3wes31f9)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix "œ" character for French BGL dictionaries
+* Support Stardict IFO file encoded with UTF-8
+* Babylon .bgl: don't encode to utf-8 already encoded articles
+* Fix show of abbreviations in XDXF dictionaries
+* Show new translation after group changing
+* Show decription for XDXF, DSL, Stardict, AARD dictionaries
+* Fix keywords per one article limitation for DSL dictionaries
+* Update Italian translation
+* Update Tajik translation
+* Update locale/zh_CN.ts
+* Update Russian translation
+
 ## **GoldenDict 1.0.1-271-geaa62e6**
 
 Date: ***19 July 2012*** 
