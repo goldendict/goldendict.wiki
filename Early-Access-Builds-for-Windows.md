@@ -1,5 +1,29 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-313-g83bdb1d**
+
+Date: ***19 September 2012*** 
+
+[Download](http://www.mediafire.com/download.php?6q4a56yp7ifljpu)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Add shortcut for show/hide history
+* Import history from file
+* Allow to turn on/off history in preferences
+* Add word to history through context menu
+* Close popup menus when ScanPopup window closes
+* Adjust dictionary indexing
+* Show/hide optional parts of articles (DSL dictionaries only)
+* Support 64-bit index in AARD dictionaries
+* Win-specific: Scan popup now work in GoldenDict article tabs
+* Ctrl(Shift)+Click on "Found in dictionaries" pane do same action as on dictionary toolbar
+* Update Russian translation
+
 ## **GoldenDict 1.0.1-289-g0da4b83**
 
 Date: ***09 September 2012*** 
