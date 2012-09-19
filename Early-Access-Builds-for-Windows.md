@@ -20,7 +20,7 @@ Most interesting changes (since the previous EA build):
 * Adjust dictionary indexing
 * Show/hide optional parts of articles (DSL dictionaries only)
 * Support 64-bit index in AARD dictionaries
-* Win-specific: Scan popup now work in GoldenDict article tabs
+* Scan popup now work in GoldenDict article tabs
 * Ctrl(Shift)+Click on "Found in dictionaries" pane do same action as on dictionary toolbar
 * Update Russian translation
 
