@@ -2,3 +2,6 @@
 * Open translation in a new tab (from the translate line):  **Ctrl-Enter** or **Alt-Enter**
 * Next/previous history: **Alt-Right**/**Alt-Left**
 * Jump to the next/previous dictionary in the results: **Alt-Down**/**Alt-Up**
+* Show/hide main menu: **Ctrl-M**
+* Turn on/off articles optionsl parts expanding for current tab: **Ctrl-8**/**Ctrl-\*(Numpad)**
+(in GoldenDict 1.0.1-313-g83bdb1d and later)
