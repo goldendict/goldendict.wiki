@@ -1,0 +1,32 @@
+### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
+
+## **GoldenDict 1.0.1-313-g83bdb1d**
+
+Date: ***24 September 2012*** 
+
+* [Download 32-bit Linux Portable](http://www.mediafire.com/?v83pirf56bsy4ph)
+* [Download 64-bit Linux Portable](http://www.mediafire.com/?hmwiibdjen1t6w0)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>Qt 4.8.1</font>** libs.
+[Read the forum for more info about these builds and known issues particular to the Mac OS X version](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Add shortcut for show/hide history
+* Import history from file
+* Allow to turn on/off history in preferences
+* Add word to history through context menu
+* Close popup menus when ScanPopup window closes
+* Adjust dictionary indexing
+* Show/hide optional parts of articles (DSL dictionaries only)
+* Support 64-bit index in AARD dictionaries
+* Scan popup now work in GoldenDict article tabs
+* Ctrl(Shift)+Click on "Found in dictionaries" pane do same action as on dictionary toolbar
+* Update Russian translation
+
+**Note:**
+Please test and report any found errors/problems in our [issue tracker](https://github.com/goldendict/goldendict/issues).
+Before reporting bugs, please [check the forum for well-known issues that are particular to this Mac OS X build](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
+
