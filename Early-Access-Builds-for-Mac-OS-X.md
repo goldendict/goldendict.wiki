@@ -4,8 +4,7 @@
 
 Date: ***24 September 2012*** 
 
-* [Download 32-bit Linux Portable](http://www.mediafire.com/?v83pirf56bsy4ph)
-* [Download 64-bit Linux Portable](http://www.mediafire.com/?hmwiibdjen1t6w0)
+* [Download Universal version (32-bit and 64-bit intel, no PPC support)](http://www.mediafire.com/?zc7wll2pldmlqlf)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>Qt 4.8.1</font>** libs.
 [Read the forum for more info about these builds and known issues particular to the Mac OS X version](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
