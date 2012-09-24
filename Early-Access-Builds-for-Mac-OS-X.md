@@ -7,7 +7,7 @@ Date: ***24 September 2012***
 * [Download Universal version (32-bit and 64-bit intel, no PPC support)](http://www.mediafire.com/?zc7wll2pldmlqlf)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>Qt 4.8.1</font>** libs.
-[Read the forum for more info about these builds and known issues particular to the Mac OS X version](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
+[Read the forum for more info about these builds and known issues particular to the Mac OS X version](http://goldendict.org/forum/viewtopic.php?f=4&t=1933).
 
 Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
 
@@ -27,5 +27,5 @@ Most interesting changes (since the previous EA build):
 
 **Note:**
 Please test and report any found errors/problems in our [issue tracker](https://github.com/goldendict/goldendict/issues).
-Before reporting bugs, please [check the forum for well-known issues that are particular to this Mac OS X build](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
+Before reporting bugs, please [check the forum for well-known issues that are particular to this Mac OS X build](http://goldendict.org/forum/viewtopic.php?f=4&t=1933).
 
