@@ -20,6 +20,7 @@ Most interesting changes (since the previous EA build):
 * Dictionary bar solo mode: Ctrl+click turn on all dictionaries, Shift+click restore previous state
 * Fix autoplay of some audiolinks
 * "Sound" button on toolbar always play first obtained sound
+* Support sound packs in zip archive (.zips)
 * Add Alt+PgDown/PgUp shortcuts to select next/previous group
 * Remove redundant spaces while translating clipboard
 * Update Russian translation
