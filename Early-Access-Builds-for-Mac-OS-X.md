@@ -13,8 +13,8 @@ Detailed lists of changes is [here](https://github.com/goldendict/goldendict/com
 
 Most interesting changes (since the previous EA build):
 
-* Show information about a dictionary on rigth mouse click in "Found in" pane
-* Win-specific: Show translation in popup window istead of sending word to GD main window while scanning GD main window
+* Show information about a dictionary on right mouse click in "Found in" pane
+* Win-specific: Show translation in popup window instead of sending word to GD main window while scanning GD main window
 * Add "Dictionary info" item to dictionary bar context menu
 * Own muted dictionaries list for each group
 * Add option for word selection by single mouse click
