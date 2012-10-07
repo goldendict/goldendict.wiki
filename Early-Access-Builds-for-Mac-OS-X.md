@@ -1,5 +1,31 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-333-g8e4b384**
+
+Date: ***07 October 2012*** 
+
+[Download Universal version (32-bit and 64-bit intel, no PPC support)](http://www.mediafire.com/?c85ye5gnx6pd355)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>Qt 4.8.1</font>** libs.
+[Read the forum for more info about these builds and known issues particular to the Mac OS X version](http://goldendict.org/forum/viewtopic.php?f=4&t=1933).
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Show information about a dictionary on rigth mouse click in "Found in" pane
+* Win-specific: Show translation in popup window istead of sending word to GD main window while scanning GD main window
+* Add "Dictionary info" item to dictionary bar context menu
+* Own muted dictionaries list for each group
+* Add option for word selection by single mouse click
+* Dictionary bar solo mode: Ctrl+click turn on all dictionaries, Shift+click restore previous state
+* Fix autoplay of some audiolinks
+* "Sound" button on toolbar always play first obtained sound
+* Support sound packs in zip archive (.zips)
+* Add Alt+PgDown/PgUp shortcuts to select next/previous group
+* Remove redundant spaces while translating clipboard
+* Update Russian translation
+
 ## **GoldenDict 1.0.1-313-g83bdb1d**
 
 Date: ***24 September 2012*** 
