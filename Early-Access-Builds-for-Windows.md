@@ -1,3 +1,5 @@
+### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
+
 ## **GoldenDict 1.0.1-353-g521b887**
 
 Date: ***15 November 2012*** 
@@ -22,8 +24,6 @@ Most interesting changes (since the previous EA build):
 * Some encoding in BGL (goldendict.org/forum/viewtopic.php?f=6&t=1222)
 * Some more encoding in BGL (issue #53, goldendict.org/forum/viewtopic.php?f=5&t=1535)
 * Prevent some potential crashes on broken bgl
-
-### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
 ## **GoldenDict 1.0.1-333-g8e4b384**
 
