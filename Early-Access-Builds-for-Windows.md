@@ -1,3 +1,28 @@
+## **GoldenDict 1.0.1-353-g521b887**
+
+Date: ***15 November 2012*** 
+
+[Download](http://www.mediafire.com/download.php?3pob7vg4fo6dk8j)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix sound files search in .zips
+* Whitespaces between xdxf tags
+* Avoid Qt 4.8 tabs bug in "Groups" dialog
+* Win-specific: Update third-party libraries to last official version
+* Tajik Language Updates
+* Dictionary bar icons size when small icons selected
+* Transcriptions in BGL dictionaries (Issue #121)
+* Update history when clicking links on page (issue #120)
+* Lost some settings when "Options" dialog called (issue #135)
+* Some encoding in BGL (goldendict.org/forum/viewtopic.php?f=6&t=1222)
+* Some more encoding in BGL (issue #53, goldendict.org/forum/viewtopic.php?f=5&t=1535)
+* Prevent some potential crashes on broken bgl
+
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
 ## **GoldenDict 1.0.1-333-g8e4b384**
