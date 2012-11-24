@@ -1,5 +1,29 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-367-ga33f037**
+
+Date: ***24 November 2012*** 
+
+[Download](http://www.mediafire.com/download.php?8dwgyavguzumvln)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix crash in some cases after new group adding
+* Wiki images fix
+* Some more encoding in bgl (issue #53 again)
+* Show description for bgl dictionaries
+* Fix some bgl indexing error
+* Show more info for babylon, stardict, aard dictionaries (issue #91)
+* Replace html tags in "copyright" field for bgl dictionaries (issue #137)
+* Try to fix rare errors with articles corruption
+* Handle insided cards in dsl dictionaries
+* Win-specific: Play sounds via Bass library
+* update Russian translation
+
 ## **GoldenDict 1.0.1-353-g521b887**
 
 Date: ***15 November 2012*** 
