@@ -1,5 +1,30 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-409-g96dfa23**
+
+Date: ***14 December 2012*** 
+
+[Download](http://www.mediafire.com/download.php?f4wc32ml4tkzh3v)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Handle "dict" attribute in "ref" tag for dsl dictionaries
+* Show target dictionary name in status line if link points to other dictionary
+* Handle "^~" combination in dsl dictionaries
+* Custom icons for .zips and .lsa
+* Custom icons for websites
+* Avoid duplicates in dictionaries list
+* Images size limit for dsl dictionaries
+* Custom icons for external programs
+* Custom icons for morphology dictionaries
+* Switch user styles on-the-fly
+* update Russian translation
+* Update Argentinian Spanish translation
+
 ## **GoldenDict 1.0.1-367-ga33f037**
 
 Date: ***24 November 2012*** 
