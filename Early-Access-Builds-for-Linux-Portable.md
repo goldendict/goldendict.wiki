@@ -1,5 +1,58 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-501-g0040469**
+
+Date: ***19 January 2013*** 
+
+* [Download 32-bit Linux Portable](http://www.mediafire.com/?d9idq7b5466sixq)
+* [Download 64-bit Linux Portable](http://www.mediafire.com/?2basw0gov2tk5x3)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>Qt 4.7.4</font>** libs.
+[Read the forum for more info about these builds and known issues particular to the portable Linux version](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Sorting in dictionaries list
+* Refactor auto groups creation
+* Handle decoding errors in some bgl dictionaries
+* Tooltips for groups tabs
+* Updated UI: Browser-like interface vs search in the sidebar
+* "Back" and "Forward" buttons in scan popup window
+* Tweaked content margins for dictsPane
+* Focus GoldenDict window after restoring it from tray by hotkey under Ubuntu (issue #95)
+* Implemented "Always on Top" functionality
+* Added a new "Menu Button" when the main menubar is hidden
+* Added shortcuts for the both sidepanels (Ctrl+S for search, Ctrl+R for results navigation)
+* Quick search/filter for dictionary names in settings (Dictionaries and Groups tabs)
+* Middle-click over tab must close tab
+* Better keyboard support in Dictionaries tab
+* History Pane rewrite
+* Handle big entries in bgl
+* Update Russian translation
+* Add Aymara translation by Amos Batto
+* Update Argentinian Spanish translation
+* Update Lithuanian translation
+* Update Italian translation
+* Update Brazilian Portuguese translation by MCHAL
+* Add belarusian translation
+* Handle "dict" attribute in "ref" tag for dsl dictionaries
+* Show target dictionary name in status line if link points to other dictionary
+* Handle "^~" combination in dsl dictionaries
+* Custom icons for .zips and .lsa
+* Custom icons for websites
+* Avoid duplicates in dictionaries list
+* Images size limit for dsl dictionaries
+* Custom icons for external programs
+* Custom icons for morphology dictionaries
+* Switch user styles on-the-fly
+
+**Note:**
+Please test and report any found errors/problems in our [issue tracker](https://github.com/goldendict/goldendict/issues).
+Before reporting bugs, please [check the forum for well-known issues that are particular to this Portable Linux build](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
+
+
 ## **GoldenDict 1.0.1-367-ga33f037**
 
 Date: ***24 November 2012*** 
