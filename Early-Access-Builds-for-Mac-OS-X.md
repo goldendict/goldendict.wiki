@@ -1,5 +1,54 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+
+## **GoldenDict 1.0.1-501-g0040469**
+
+Date: ***19 January 2013*** 
+
+[Download Universal version (32-bit and 64-bit Intel, no PPC support)](http://www.mediafire.com/?e9yv77fcb5l5hw4)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>Qt 4.8.1</font>** libs.
+[Read the forum for more info about these builds and known issues particular to the Mac OS X version](http://goldendict.org/forum/viewtopic.php?f=4&t=1933).
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Sorting in dictionaries list
+* Refactor auto groups creation
+* Handle decoding errors in some bgl dictionaries
+* Tooltips for groups tabs
+* Updated UI: Browser-like interface vs search in the sidebar
+* "Back" and "Forward" buttons in scan popup window
+* Tweaked content margins for dictsPane
+* Focus GoldenDict window after restoring it from tray by hotkey under Ubuntu (issue #95)
+* Implemented "Always on Top" functionality
+* Added a new "Menu Button" when the main menubar is hidden
+* Added shortcuts for the both sidepanels (Ctrl+S for search, Ctrl+R for results navigation)
+* Quick search/filter for dictionary names in settings (Dictionaries and Groups tabs)
+* Middle-click over tab must close tab
+* Better keyboard support in Dictionaries tab
+* History Pane rewrite
+* Handle big entries in bgl
+* Update Russian translation
+* Add Aymara translation by Amos Batto
+* Update Argentinian Spanish translation
+* Update Lithuanian translation
+* Update Italian translation
+* Update Brazilian Portuguese translation by MCHAL
+* Add belarusian translation
+* Handle "dict" attribute in "ref" tag for dsl dictionaries
+* Show target dictionary name in status line if link points to other dictionary
+* Handle "^~" combination in dsl dictionaries
+* Custom icons for .zips and .lsa
+* Custom icons for websites
+* Avoid duplicates in dictionaries list
+* Images size limit for dsl dictionaries
+* Custom icons for external programs
+* Custom icons for morphology dictionaries
+* Switch user styles on-the-fly
+
+
 ## **GoldenDict 1.0.1-367-ga33f037**
 
 Date: ***24 November 2012*** 
@@ -37,6 +86,7 @@ Most interesting changes (since the previous EA build):
 * Some more encoding in BGL (issue #53, goldendict.org/forum/viewtopic.php?f=5&t=1535)
 * Prevent some potential crashes on broken bgl
 
+
 ## **GoldenDict 1.0.1-333-g8e4b384**
 
 Date: ***07 October 2012*** 
@@ -62,6 +112,7 @@ Most interesting changes (since the previous EA build):
 * Add Alt+PgDown/PgUp shortcuts to select next/previous group
 * Remove redundant spaces while translating clipboard
 * Update Russian translation
+
 
 ## **GoldenDict 1.0.1-313-g83bdb1d**
 
