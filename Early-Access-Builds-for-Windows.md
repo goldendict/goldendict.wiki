@@ -1,5 +1,39 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-581-g757ad64**
+
+Date: ***14 February 2013*** 
+
+[Download](http://www.mediafire.com/download.php?xdmq2cprwfkqe9x)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Make the popup window more compact by reducing margins and spacing to 3px
+* Fixed #169: Cannot deselect the article when 'select word' by single click is enabled
+* Fixed #176: Menu button is not centered when toolbar is vertically positioned
+* Fixed #188: Switching the UI mode should focus the translate line and update it
+* Properly restore main window maximized state when it activated through tray icon
+* Fixed #191: New UI in the scan popup, replace 3 separate widgets with the translate box
+* Win-specific: Properly scan right-to-left words in GD window
+* Fixed #192: Dynamically adjust the suggestion list in the new UI
+* Win-specific: Properly save/restore main window configuration when it maximized
+* Don't show welcome page header in window title (issue #195)
+* Custom icon support for babylon and dictd dictionaries
+* Custom icon support for Sound dir dictionaries
+* Periodical save of history (issue #209)
+* Windows switching under Ubuntu Unity (issue #204)
+* Mac-specific: BGL dictionaries under Mac OS X (issue #128)
+* Update Russian translation
+* Added French Translation
+* Update Argentinian Spanish translation
+* Update Lithuanian translation
+* Update Belarusian translation
+* Update Ukrainian locale
+
 ## **GoldenDict 1.0.1-501-g0040469**
 
 Date: ***19 January 2013*** 
