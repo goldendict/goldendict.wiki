@@ -2,7 +2,7 @@
 ***
 
 Welcome to Goldendict; the world's best dictionary management application.
-> Okay, I know that sounds like marketing/advertisement feel to it. But it is actually true. Use it for a month or so and comeback and read it again and if you are still not convinced you can edit this page.
+> Okay, I know that has a marketing/advertisement feel to it. But it is actually true. Use it for a month or so and comeback and read it again and if you are still not convinced you can edit this page.
 
 Goldendict has so many awesome features (Did I say it is the world's best dictionary management application?). This is a quick introduction that explains the basics of the Goldendict application so that you can easily start using the application.
 
