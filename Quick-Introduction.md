@@ -1,4 +1,5 @@
 This is a quick introduction that explains the basics of the Goldendict application. 
+(This is a work in progress)
 
 # What is Goldendict?
 Goldendict is a dictionary application, where you can add dictionaries and search for definitions. 
