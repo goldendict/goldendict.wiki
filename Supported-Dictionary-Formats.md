@@ -14,8 +14,8 @@ Goldendict supports many dictionary formats. The main formats are listed below. 
 2.     Arbitrary sets of sound files
 
 # Online Dictionaries
-1. GoldenDict supports so many online dictionaries that it almost impossible to list them all here.
+GoldenDict supports so many online dictionaries that it almost impossible to list them all here.
 
 > A few of the examples are wikipedia, Oxford, Lingoes, Merriam Websters
 
-If you are using an online dictionary most probably that will work with Goldendict
+If you are using an online dictionary most probably that will work with Goldendict.
