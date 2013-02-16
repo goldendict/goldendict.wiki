@@ -15,6 +15,7 @@ One of the best features of Goldendict is that it can show definitions from more
 > If you used dictionary applications like Stardict, Lingoes, Babylon, AbbyLingvo etc., you already know how it works. What you might not know is that Goldendict supports dictionary files from all those applications and many more formats.
 
 You can find the supported dictionary formats here.
+
 **Note:** lingoes format dictionaries are only supported in the paid-mobile version.
 
 # No dictionaries are installed with the Goldendict
