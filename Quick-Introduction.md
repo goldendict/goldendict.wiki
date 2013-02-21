@@ -23,4 +23,5 @@ As I said above, Goldendict supports many formats, but no actual dictionaries co
 > When you first install the dictionary, you have to install actual dictionaries before you can start using the application.
 You have to get the actual dictionary files from somewhere else. But don't worry; there are many free dictionaries which you can download and use with Goldendict.
 
-# Adding dictionaries to Goldendict
+# How to install the dictionary files in goldensict?
+You can find the adding, deleting, grouping (and many other management information) of dictionaries here.
