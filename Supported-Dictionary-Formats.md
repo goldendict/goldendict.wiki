@@ -7,11 +7,15 @@ Goldendict supports many dictionary formats. The main formats are listed below. 
 3.     Dictd dictionaries (index, dict and dz)
 4.     ABBYY Lingvo dictionaries (dsl)
 5.     Lingoes dictionaries (ld2)  - Only in the mobile version
+6.     XDXF dictionaries (xdxf) - Desktop version build 1.0.1-210-gfb179ac and later
+7.     AARD dictionaries (aar) - Desktop version build 1.0.1-223-g81ee55a and later
+8.     SDict dictionaries (dct) - Desktop version build 1.0.1-223-g81ee55a and later
 
 # Audio pronunciation dictionary formats
 
 1.     ABBYY Lingvo audio files (.lsa and .dat)
 2.     Arbitrary sets of sound files
+3.     Compressed sound packs (zips) - Desktop version build 1.0.1-333-g8e4b384 and later
 
 # Online Dictionaries
 GoldenDict supports so many online dictionaries that it almost impossible to list them all here.
