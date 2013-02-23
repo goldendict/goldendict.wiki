@@ -4,7 +4,9 @@
 
 Date: ***14 February 2013*** 
 
-[Download](http://www.mediafire.com/download.php?xdmq2cprwfkqe9x)
+[Download (7z)](http://www.mediafire.com/download.php?xdmq2cprwfkqe9x)
+
+[Download (zip)](http://www.mediafire.com/download.php?090cidz97j25d77)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
 
