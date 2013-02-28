@@ -4,7 +4,7 @@
 
 Date: ***14 February 2013*** 
 
-[Download (7z)](http://www.mediafire.com/download.php?xdmq2cprwfkqe9x)
+[Download (7z)](http://d-h.st/ro4)
 
 [Download (zip)](http://www.mediafire.com/download.php?090cidz97j25d77)
 
@@ -40,7 +40,7 @@ Most interesting changes (since the previous EA build):
 
 Date: ***19 January 2013*** 
 
-[Download](http://www.mediafire.com/download.php?tvryo4imv4yayg5)
+[Download](http://d-h.st/t4y)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
 
@@ -76,7 +76,7 @@ Most interesting changes (since the previous EA build):
 
 Date: ***14 December 2012*** 
 
-[Download](http://www.mediafire.com/download.php?f4wc32ml4tkzh3v)
+[Download](http://d-h.st/zWu)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
 
