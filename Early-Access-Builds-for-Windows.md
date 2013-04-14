@@ -1,5 +1,60 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-662-gace29d3**
+
+Date: ***14 April 2013*** 
+
+[Download (7z)](http://d-h.st/GkS)
+
+[Download (zip)](http://www.mediafire.com/download.php?omwom5pspjxrk7l)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Use the native OS dialog to save articles, store the save location in a config
+* Mac-specific: Implement scanning under Mac OS X (issue #129)
+* Mac-specific: Implement hotkeys under Mac OS X (issue #129)
+* Disable clipboard change tracking for Windows and MacOS
+* Add language name to "Wiktionary" name for AARD dictionaries (issue #244)
+* Add language name to "Wikipedia" name for AARD dictionaries (issue #244)
+* Mac-specific: Interaction with Mac OS application menu (issue #255)
+* Fixed #254: Mac OS X: TranslateBox alignment issues
+* Add some more encodings for online dictionaries (issue #252)
+* Fix link handling in Aard dictionaries (issue #243)
+* Handle Stardict resources in zip archive (issue #99)
+* Lingoes theme/style (by anion23)
+* Another lingoes style. The previous one is renamed to Lingoes-Blue
+* Added a new built-in style 'Modern' (Prefs->Interface->Display Style->Modern)
+* Increase the main icon from 24x24 to 32x32 size (issue #183)
+* Fixed #239: Couldn't play sounds via some external programs on Windows
+* Handle dictzip errors without program termination (Fix issue #207)
+* Set the minimum zoom level from 0.7 to 0.1
+* Fixed #237: Proper dictionary title (DICT format)
+* Add Lojban language code (issue #233)
+* Fixed #232: history pane doesn't retain cleared state after restarting goldendict
+* Handle article decoding errors for Aard dictionaries
+* Fixed #225: Tiny print preview window in Windows 7
+* Synchronize dicionary icons size in popup and main windows (issue #168)
+* Save images and sounds via context menu (issue #223)
+* Clear dictionaries lists before dictionaries rescan
+* Support for external css in Stardict dictionaries with html output format
+* Do not resize vertically the scan pop-up's translate box
+* Fixed #221: The words list is not the top panel (on Linux)
+* Update Russian translation
+* Update Argentinian Spanish translation
+* Updated French translation
+* Update Brazilian Portuguese translation by MCHAL, closes #234
+* Updated Greek translation by jennie
+* Update belarusian translation
+* Korean localization by panho10
+* Updated Korean translation by Panho Ku
+* Tajik Language Updates
+* Update Slovak translation
+* Dutch localization (by Cris)
+
 ## **GoldenDict 1.0.1-581-g757ad64**
 
 Date: ***14 February 2013*** 
