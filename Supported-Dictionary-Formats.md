@@ -10,6 +10,7 @@ Goldendict supports many dictionary formats. The main formats are listed below. 
 6.     XDXF dictionaries (xdxf) - Desktop version build 1.0.1-210-gfb179ac and later
 7.     AARD dictionaries (aar) - Desktop version build 1.0.1-223-g81ee55a and later
 8.     SDict dictionaries (dct) - Desktop version build 1.0.1-223-g81ee55a and later
+9.     MDict dictionaries (.mdd/.mdd) - Desktop version build 1.0.1-675-g487ba6b and later
 
 # Audio pronunciation dictionary formats
 
