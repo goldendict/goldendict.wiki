@@ -2,15 +2,15 @@ Goldendict supports many dictionary formats. The main formats are listed below. 
 
 # Offline Dictionary formats
 
-1.     StarDict dictionaries (ifo, dict, idx, and syn formats)
-2.     Babylon dictionaries (bgl format)
-3.     Dictd dictionaries (index, dict and dz)
-4.     ABBYY Lingvo dictionaries (dsl)
-5.     Lingoes dictionaries (ld2)  - Only in the mobile version
-6.     XDXF dictionaries (xdxf) - Desktop version build 1.0.1-210-gfb179ac and later
-7.     AARD dictionaries (aar) - Desktop version build 1.0.1-223-g81ee55a and later
-8.     SDict dictionaries (dct) - Desktop version build 1.0.1-223-g81ee55a and later
-9.     MDict dictionaries (.mdd/.mdd) - Desktop version build 1.0.1-675-g487ba6b and later
+1.     StarDict dictionaries (**.ifo**, **.dict**, **.idx**, and **.syn** files)
+2.     Babylon dictionaries (**.bgl** files)
+3.     Dictd dictionaries (**.index**, **.dict** and **.dict.dz** files)
+4.     ABBYY Lingvo dictionaries (**.dsl**, **.dsl.dz**, **.lsd**) - lsd support only in mobile version
+5.     Lingoes dictionaries (**.ld2**)  - Only in the mobile version
+6.     XDXF dictionaries (**.xdxf**, **.xdxf.dz**) - Desktop version build 1.0.1-210-gfb179ac and later
+7.     AARD dictionaries (**.aar**) - Desktop version build 1.0.1-223-g81ee55a and later
+8.     SDict dictionaries (**.dct**) - Desktop version build 1.0.1-223-g81ee55a and later
+9.     MDict dictionaries (**.mdd** and **.mdd** files) - Desktop version build 1.0.1-675-g487ba6b and later
 
 # Audio pronunciation dictionary formats
 
