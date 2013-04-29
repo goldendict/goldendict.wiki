@@ -1,7 +1,7 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
 
-## **GoldenDict 1.0.1-701-g3df609d**
+## **GoldenDict 1.0.1-709-g3df609d**
 
 Date: ***28 April 2013*** 
 
