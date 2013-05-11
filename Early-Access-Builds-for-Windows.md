@@ -1,5 +1,65 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+## **GoldenDict 1.0.1-763-g8b23f07**
+
+Date: ***11 May 2013*** 
+
+[Download (7z)](http://d-h.st/pGJ)
+
+[Download (zip)](http://www.mediafire.com/download.php?hf34wo6ta6rqx54)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fixed #305: Stardict: Serious incompatibility with indentation
+* Win-specific: Update zLib to last official version 1.2.8 (issue #299)
+* Handle errors during configuration file loading
+* Fix crashes due to deletion resources owned by QNetworkAccessManager
+* Aard: a little optimization during indexing
+* Mac-specific: Add headers and libraries for build under Mac OS X
+* Mac-specific: Implement text-to-speech feature under Mac OS X
+* Fixed #297: Regression in Lingvo style
+* Mac OS: adjust the pro file to be able to build with brew
+* MDict: Use reluctant matching for anchor processing
+* Add internal audio player(ffmpeg/libav + libao).
+* Add win libs and build scripts for libao and ffmpeg
+* Better protect the visual style against broken dictionaries
+* Add extension for speex encoded sounds
+* MDict: Support audio links in <area> tag
+* Win-specific: Fix Ctrl+C emulation pass-through in hotkey wrapper
+* Win-specific: Fix Ctrl+Ins pass-through in hotkey wrapper
+* MDict: handle malformed resource link without quotes
+* Support large dictionary files; indexing speed improvement
+* Clean-up stray <a> tags in some broken MDX dictionaries.
+* Win-specific: Add volume and rate tuning for TTS, fix some errors
+* MDict: ltrim unprintable characters from filename
+* MDict: append orphan style in the end, related to goldendict/goldendict#271
+* Fixed #271: MDict: A mechanism to clean-up invalid HTML cards
+* Fix some tags handling in Aard dictionaries
+* Win-specific: Add TTS support for Windows
+* MDict: add unique id prefix for anchors
+* Proper text color inside MDict's <a> tag
+* MDict: support file URI scheme in image/css links.
+* MDict: fix malformed <a> tag with name break "Modern", "Lingoes" ... style
+* AARD: Don't try to read and decode too big articles, it is most likely error in dictionary
+* MDict (.mdx/.mdd) format support (by Timon Wong)
+* Try to load QT translation files from GD "locale" folder at first
+* DSL compatibility: Enforce the example color even if the childen tags say otherwise
+* DSL compatibility: a label is always of green color
+* DSL compatibility: a label (text enclosed in [p] tags) is always of normal weight
+* Fixed #265: Wrong dictionary info when filter is active in the Groups tab
+* Update Polish translation (by Grzegorz Karpowicz)
+* Update Dutch translation (by Cris)
+* Update Tajik Translation (by Victor Ibragimov)
+* Update belarusian translation (by Maksim Tamkovic)
+* Updated French translation (by VirtualTam)
+* Update simplified chinese translation (by Timon Wong)
+* Update Russian translation (by Abs62)
+* Update Argentinian Spanish translation (by Julian Depetris Chauvin)
+
 ## **GoldenDict 1.0.1-662-gace29d3**
 
 Date: ***14 April 2013*** 
