@@ -1,4 +1,4 @@
-### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
+### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS or RELEASE CANDIDATE builds, not the final releases.
 
 
 ## **GoldenDict 1.5.0-RC-11-g6a39192**
