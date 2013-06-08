@@ -1,5 +1,65 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
 
+
+## **GoldenDict 1.5.0-RC-11-g6a39192**
+
+Date: ***08 June 2013*** 
+
+[Download (7z)](http://d-h.st/chC)
+
+[Download (zip)](http://www.mediafire.com/download.php?vtbkyc819gj8pzn)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.4</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Eliminate the tab scroll buttons in Preferences and Dictionaries dialogs
+* Properly update the results pane when closing tabs
+* Initialize ssl libraries at program start (may affect on issue #303)
+* DSL: Expand headwords in subcards
+* Switching to 1.5.0 version
+* Win-Specific: Embed appropriate manifest.
+* MDict: Fix compatibility between 32/64 bit indices (Fix #340).
+* Adjusted Babylon style's Expand/Collapse buttons
+* Adjust Modern and Lingoes-Blue styles to handle expand/collapse buttons better
+* Allow to collapse/expand articles; auto collapse for big articles (issue #331)
+* Fixed #333: Do not allow the floating elements to overflow to the other cards
+* Fix pronunciation for active article (if not avaialbe, fallback to the first one)
+* Show Qt version, GCC version and 32/64 bits in About dialog
+* Fix crash when right clicking dicts list if scan pop is disabled
+* Reload tabs content and suggestion list after dictionaries rescan (issue #330)
+* Add "Inspect" action to context menu
+* Fix potential crash on exit with multiple tabs opened
+* Fixed #328: Eliminate partially-checked checkboxes in Pereferences
+* Add an option to enable saving resource files with articles (#321)
+* Fix unexpected result using QString::toStdWString() (fix #107 again, QTBUG-25536)
+* Add "Copy Image" option into images context menu
+* Dsl: Handle SVG images
+* FFmpeg: Fix potential crash on some codecs (speex for example)
+* Stardict: Isolate resources stylesheets
+* Mdx: Isolate resources stylesheets (issie #290)
+* Ui-Tweak: auto-fitting dict name for initializing window
+* MDict: User friendly error reporting for article request
+* Mac-specific: Fix hotkeys when non-english keyboard layout selected
+* XDXF: Fix infinite loop for malformed files. (Issue #319)
+* Fixed #314: Mac-specific: Do not enforce the default icon, allow icon customization.
+* Disable the Scan Pop-up when a Preferences dialog is open
+* Added an option to hide GoldenDict identification in the HTTP User-Agent headers (Issue #259).
+* Add "Copy as text" feature (issue #311)
+* audio: localizable error string
+* Add jpg image format as an option for dictionary icons.
+* MDict: Add volumes support for mdd files
+* Update Russian translation (by Abs62)
+* Updated Tajik Translation (by Victor Ibragimov)
+* Update lt_LT.ts (by embar-)
+* Update belarusian translation (by Maksim Tomkowicz)
+* Updated French translation (by VirtualTam)
+* Updated the Dutch localization (by Cris).
+* Update Simplified Chinese translation (by Timon Wong)
+* Updated Brazilian Portuguese translation by Alexandro Casanova
+
 ## **GoldenDict 1.0.1-763-g8b23f07**
 
 Date: ***11 May 2013*** 
