@@ -1,5 +1,8 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS or RELEASE CANDIDATE builds, not the final releases.
 
+Please file all the found issues on the [GitHub issue tracking page](https://github.com/goldendict/goldendict/issues), or file a [pull request](https://github.com/goldendict/goldendict/pulls) if you have a fix available.
+
+General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
 ## **GoldenDict 1.5.0-RC-11-g6a39192**
 
