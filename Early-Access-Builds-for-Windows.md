@@ -4,6 +4,62 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **GoldenDict 1.5.0-RC-98-g46bbe67**
+
+Date: ***24 Jule 2013*** 
+
+[Download (7z)](http://d-h.st/Ls3)
+
+[Download (zip)](http://www.mediafire.com/download.php?32y560o8f289sd8)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Build with Qt 4.8.5
+* Fixed #183: Provide a higher resolution main GoldenDict icon
+* State the minimal required Qt version: 4.5
+* Enhanced support for RTL languages in articles
+* DSL: Strip comments "{{...}}" when reading file
+* Refactor show dictionary info in "Groups" tab
+* Properly handle non-normalized unicode headwords
+* Aard: Better isolate the cards from each other; protect against broken HTML
+* DSL: properly handle [m] tag
+* Jump to article when double-clicking on dictinary in "Found in Dictionaries"
+* Consider .ogm files as video
+* Consider *.mp4 files to be video not audio
+* Stop the internal audio player when the page is closed or changed
+* DSL: Support video resources
+* Dictd: Properly style the phonetic data and references/links
+* Dictd: Support extended Dictd format (--index-keep-orig) with 4 entries in the index
+* Linux: Better detection of installation prefix
+* Linux: Use $PREFIX/share/goldendict for locale files per Linux conventions
+* Linux: Fixed #359: Crash on Xubuntu 13.04 x64 due to XGrabKey
+* Linux: Automatically add installed opendict dictionaries (/usr/share/opendict)
+* Linux: Preconfigure goldendict-wordnet path (patch by Dmitry E. Oboukhov)
+* Linux: Do not install anything in $PREFIX/share/app-install (patch by Dmitry E. Oboukhov)
+* Linux: Remove 'Applications' category from desktop file (patch by Dmitry E. Oboukhov)
+* Enhanced XDXF support (by soshial)
+* Programs: Don't write word to standard input if %GDWORD% is presented in arguments (issue #351)
+* Fixed a long-broken "Edit dictionary" action in the dictionary bar's context menu
+* New interface preference: Context menu dictionaries limit
+* Add "Edit dictionary" and "Open folder" buttons to the Dictionary Info dialog
+* Win-specific: Select in Explorer the main dictionary file when opening the dictionary folder
+* Reload the open tabs when groups and dictionary order is changed
+* XDXF: Fix some tags handling (issue #349)
+* Win-specific: Pass-through first part of compound hotkey
+* Fixed #347: Provide Dictionary Info for the online dictionaries
+* "Open dictionary folder" action in context menu (issue #344)
+* Update Russian translation (by Abs62)
+* Updated French translation (by VirtualTam)
+* Update belarusian translation (by Maksim Tomkowicz)
+* Update Simplified Chinese translation (by Timon Wong)
+* Updated Dutch localization (by Cris)
+* Tajik Translation Updated (by Victor Ibragimov)
+* Update pt_BR.ts (by Alexandro Casanova)
+
 ## **GoldenDict 1.5.0-RC-11-g6a39192**
 
 Date: ***08 June 2013*** 
