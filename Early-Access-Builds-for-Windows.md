@@ -4,6 +4,41 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **GoldenDict 1.5.0-RC-156-g8a20ec7**
+
+Date: ***03 September 2013*** 
+
+[Download (7z)](http://d-h.st/oRE)
+
+[Download (zip)](http://www.mediafire.com/download.php?46f7tezj3uq9lko)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Some more RTL support for wordlist and history list (issue #384)
+* Fixed #387: Paste word into new tab looks up ALL dics instead of currently selected group
+* DSL: Tweaked the Sound icon's alignment
+* Fixed #182: Provide a better Sound icon
+* Added Greek Wiki and Wiktionary online dictionaries
+* DSL: Add "http://" to link in [url] tag if it scheme not found
+* Adjust fonts for some styles: Modern, Lingoes, Lingoes-Blue
+* MDict: Fixed truncation for ASCII characters(0x20~0x30) in image urls.
+* Update simplified chinese translation (by Timon Wong)
+* Update Argentinian Spanish translation (by Julian Depetris Chauvin)
+* Serbian translation by ozzii
+* update Albanian translation by Besmir Godole
+* Update Lithuanian translation (by embar-)
+* Add Qt Lithuanian translation
+* Update Czech translation by Vit Pelcak.
+* Updated Korean localization by panho10
+* Update Italian translation by Daniele Di Pisa.
+* update of Slovak translation (by Zdenko Podobny)
+* Update Ukrainian translation by Korostil Daniel.
+* Update belarusian translation (by Maksim Tomkowicz)
+
 ## **GoldenDict 1.5.0-RC-98-g46bbe67**
 
 Date: ***24 Jule 2013*** 
