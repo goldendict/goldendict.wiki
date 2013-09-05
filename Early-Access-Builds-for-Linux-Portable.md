@@ -1,4 +1,4 @@
-### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS builds, not the final releases.
+### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS or RELEASE CANDIDATE builds, not the final releases.
 
 
 ## **GoldenDict 1.5.0-RC-154-gc7cc9e4**
@@ -455,4 +455,3 @@ Most interesting changes (since the previous EA build):
 **Note:**
 Please test and report any found errors/problems in our [issue tracker](https://github.com/goldendict/goldendict/issues).
 Before reporting bugs, please [check the forum for well-known issues that are particular to this Portable Linux build](http://goldendict.org/forum/viewtopic.php?f=4&t=1764).
-
