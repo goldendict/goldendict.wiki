@@ -4,6 +4,31 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **GoldenDict 1.5.0-RC-177-geb6ddfe**
+
+Date: ***23 September 2013*** 
+
+[Download (7z)](http://d-h.st/mqk)
+
+[Download (zip)](http://www.mediafire.com/?v04zibz2fy23yuz)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Compiler changed from gcc 4.4.0 to gcc 4.8.1. All libraries include Qt libraries now too compiled by it.
+* Don't treat folders with recognized dictionary extensions as dictionaries
+* Possibility to log GD console messages into file "gd_log.txt" in GD config directory. Activated by "--log-to-file" key in command line.
+* Handle some unhandled exceptions, fix some crashes
+* Add ZIM format support (issue #267)
+* Add Swedish translation by Lakrits
+* Update simplified chinese translation (by Timon Wong)
+* Update Spanish from Spain translation by Carlos A. Cortijo Bon
+* Update German translation by Daniel Kaneider.
+* Updated Polish translation (by Grzegorz Karpowicz)
+
 ## **GoldenDict 1.5.0-RC-156-g8a20ec7**
 
 Date: ***03 September 2013*** 
