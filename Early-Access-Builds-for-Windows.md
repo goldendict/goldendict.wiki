@@ -4,6 +4,33 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-210-gdd84c10**
+
+Date: ***03 November 2013*** 
+
+[Download (7z)](http://d-h.st/PvD)
+
+[Download (zip)](http://www.mediafire.com/?8ye8vu7rm7p8g5r)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* DSL: Fix formatting in multiline tags
+* DSL: Some more formatting fixes
+* Win-specific: Avoid wrong mouse wheel handling in QWebView if system preferences is set to "scroll by page" (issue #385)
+* Fix exception handling at article save
+* Fix unhandled exceptions at resources loading
+* Some more unhandled exceptions
+* Update suggestion list after group content editing (issue #406)
+* Update Greek translation by jennie
+* Update traditional Chinese translation. Mark strings as finished (by Julian Depetris Chauvin)
+* Update zh_TW.ts (by 黃文龍)
+* Arabic translation of GoldenDict (by Mosaab Alzoubi)
+* Add Turkmen translation by Berdy
+
 ## **GoldenDict 1.5.0-RC-177-geb6ddfe**
 
 Date: ***23 September 2013*** 
