@@ -4,6 +4,36 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-224-g8644ef0**
+
+Date: ***25 December 2013*** 
+
+[Download (7z)](http://d-h.st/GO6)
+
+[Download (zip)](http://www.mediafire.com/?oob4zroo814mqvq)
+
+[Download (installer)](http://www.mediafire.com/?1givx4lii45x4l8)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Win-specific: Refactor of main window geometry saving
+* DSL: Change default for "Expand optional parts" option
+* DSL: Small fix for accent color in "Lingoes-Blue" style
+* XDXF: Fix show of dictionary description
+* Some cosmetic in log
+* Warning in log for duplicated dictionaries ID
+* Log some debug messages only in debug build
+* Fix logging to file UTF-8 encoded messages
+* DSL: Add default color (black) for [com] tag in Lingvo style, fix colors for [*][ex] combination
+* DSL: Adjust colors for [p], [ex], [*] tags
+* DSL: Avoid breaking of [m] tag by closing some other tag
+* Win-specific: Pass file names to hunspell library in local 8-bit encoding
+* Update sk_SK.ts (by zdenop)
+
 ## **1.5.0-RC-210-gdd84c10**
 
 Date: ***03 November 2013*** 
