@@ -4,6 +4,33 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-241-gac84a73**
+
+Date: ***12 February 2014*** 
+
+[Download (7z)](http://d-h.st/M3B)  
+[Download (zip)](http://www.mediafire.com/download/9gttb42obubli4e/GoldenDict-1.5.0-RC-241-gac84a73_(QT_485)(gcc_481)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/ofq10tftbk1ysln/GoldenDict-1.5.0-RC-241-gac84a73-Install.exe)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Handle 1-bit black/white TIFF images without photometric interpretation tag
+* Don't jump to dictionary when new page opens in background
+* Sound directories: Show file names with extension if short name corresponds more than one file
+* Zips: Search sounds both by short and full name (filename with/without extention)
+* Zips: Strip spaces at the end of sound name
+* Win-specific: ScanPopup: Fix console windows scanning under Windows 8.1
+* Handle some touch screen gestures in scan popup window
+* Handle some touch screen gestures in article view window
+* Win-specific: ScanPopup: Fix some invalid results while scanning in 64-bit applications
+* Win-specific: Fix crash if TTS interface is not presented in system
+* Add config file option for track clipboard changes
+* Don't check key modifiers for new tab when word received from scan popup window
+
 ## **1.5.0-RC-224-g8644ef0**
 
 Date: ***25 December 2013*** 
