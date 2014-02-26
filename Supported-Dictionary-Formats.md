@@ -10,7 +10,7 @@ Goldendict supports many dictionary formats. The main formats are listed below. 
 6.     XDXF dictionaries (<b>.xdxf</b>, **.xdxf.dz**) - Desktop version build 1.0.1-210-gfb179ac and later
 7.     AARD dictionaries (<b>.aar</b>) - Desktop version build 1.0.1-223-g81ee55a and later
 8.     SDict dictionaries (<b>.dct</b>) - Desktop version build 1.0.1-223-g81ee55a and later
-9.     MDict dictionaries (<b>.mdd</b> and **.mdd** files) - Desktop version build 1.0.1-675-g487ba6b and later
+9.     MDict dictionaries (<b>.mdd</b> and **.mdx** files) - Desktop version build 1.0.1-675-g487ba6b and later
 10.    Zim dictionaries (<b>.zim</b> files) - Desktop version build 1.5.0-RC-177-geb6ddfe and later. (Under Linux this feature is turned off by default. To turn it on use "qmake "CONFIG+=zim_support"" (liblzma-dev package required. Or take xz 5.0.5 sources from http://tukaani.org/xz/ and compile it).)  
 
 # Audio pronunciation dictionary formats
