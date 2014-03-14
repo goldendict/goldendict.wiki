@@ -4,6 +4,33 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-264-g53d1bdd**
+
+Date: ***14 March 2014*** 
+
+[Download (7z)](http://d-h.st/lfK)  
+[Download (zip)](http://www.mediafire.com/download/xw480f5j9h5h1j4/GoldenDict-1.5.0-RC-264-g53d1bdd_(QT_485)(gcc_481)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/lsaanu3s33r3z51/GoldenDict-1.5.0-RC-264-g53d1bdd-Install.exe)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* **Allow wildcards in the input line (issue #24)**
+* Fix set of symbols [...] handling in the input line
+* **Show all headwords for selected dictionary**
+* Add Ctrl+D shortcut to switch to dictionary headwords dialog
+* Add show all groups button to groups dialog
+* Sort headwords list in dictionary headwords dialog by current locale rules
+* Call dictionary headwords dialog via context menu of dictionaries bar and dictionaries list
+* DSL: Strip unsorted parts in links to insided cards
+* Limit maximum small icon size to 21 pixel (standard icon size for Lingvo dictionaries) (issue #441)
+* Mac-specific: Change window flags for scan popup window (issue #434)
+* Show native identifiers for key modifiers
+* Update Russian translation
+
 ## **1.5.0-RC-241-gac84a73**
 
 Date: ***12 February 2014*** 
