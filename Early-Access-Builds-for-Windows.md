@@ -4,6 +4,40 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-293-g75ed194**
+
+Date: ***12 April 2014*** 
+
+[Download (7z)](http://d-h.st/7VG)  
+[Download (zip)](http://www.mediafire.com/download/6xe1alzb118mxai/GoldenDict-1.5.0-RC-293-g75ed194_(QT_485)(gcc_481)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/vmorneshnh4jqhr/GoldenDict-1.5.0-RC-293-g75ed194-Install.exe)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* BGL: Fix "width" attribute handling (issue #462)
+* Fix history saving while system shutdown
+* Fix dictionary headwords dialog calling from dictionaries list if filter string is not empty
+* Add proxy authentication dialog
+* Add system proxy choose in preferences
+* Win-specific: Fix initialization
+* Win-specific: ScanPopup: Don't use unsupported word retrieving methods for GD own windows
+* Adjust back/forward buttons icon for right-to-left window layout
+* Show description for DictD dictionaries
+* Fix case of non-ASCII symbols in path for sound directories
+* Turn off dynamic sorting in headwords dialog (it is a little faster in some cases)
+* Fix search for escaped wildcard symbols in the input line
+* Escape wildcard symbols when headword is transferred to the input line from dictionary headwords dialog
+* Win-specific: ScanPopup: Fix GD main window scanning under Win7+
+* Win-specific: ScanPopup: Fix RTL strings scanning
+* Update Russian translation (by Abs62)
+* Add Persian translation by Noori
+* Updated French translation: headwords section (by VirtualTam)
+* Update lt_LT.ts (by embar-)
+
 ## **1.5.0-RC-264-g53d1bdd**
 
 Date: ***14 March 2014*** 
