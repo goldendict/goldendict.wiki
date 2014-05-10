@@ -4,13 +4,13 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
-## **1.5.0-RC-357-gc8f0354**
+## **1.5.0-RC-358-g6cb186a**
 
 Date: ***10 May 2014*** 
 
-[Download (7z)](http://d-h.st/fxH)  
-[Download (zip)](http://www.mediafire.com/download/j3hag1qh8dnbil0/GoldenDict-1.5.0-RC-357-gc8f0354_(QT_486)(Abs62).zip)  
-[Download (installer)](http://www.mediafire.com/download/4w2anarha6o47bm/GoldenDict-1.5.0-RC-357-gc8f0354-Install.exe)  
+[Download (7z)](http://d-h.st/DoU)  
+[Download (zip)](http://www.mediafire.com/download/do1w4tbcs303tji/GoldenDict-1.5.0-RC-358-g6cb186a_(QT_486)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/hh2yg2119gep8ah/GoldenDict-1.5.0-RC-358-g6cb186a-Install.exe)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
 
