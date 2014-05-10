@@ -4,6 +4,50 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-357-gc8f0354**
+
+Date: ***10 May 2014*** 
+
+[Download (7z)](http://d-h.st/fxH)  
+[Download (zip)](http://www.mediafire.com/download/j3hag1qh8dnbil0/GoldenDict-1.5.0-RC-357-gc8f0354_(QT_486)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/4w2anarha6o47bm/GoldenDict-1.5.0-RC-357-gc8f0354-Install.exe)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* **Implement full-text search**
+* **DICT protocol support**
+* Scan popup: Fix filling of suggestion list when muted dictionaries are presented
+* Decrease minimal size of the popup window
+* Full-text search: Fix retrieving of some headwords for BGL dictionaries
+* Full-text search: Special handling for CJK chars
+* Win-specific: Rebuild third-party libraries with [Qt 4.8.6 toolchain](http://download.qt-project.org/development_releases/prebuilt/mingw_32/i686-4.8.2-release-posix-dwarf-rt_v3-rev3.7z)
+* Linux-specific: Update readme.md
+* DICT servers: Add search strategy choose
+* Add icon for text-to-speech sources tab
+* Full-text search: A little faster search in DSL dictionaries
+* A little refactoring of wildcards in the input line handling
+* Fix rare and strange crash in modern UI
+* A little tuning of interface
+* Some more errors handling
+* DSL: Fix headwords normalizing
+* DSL: Fix case of several headwords per one insided card
+* A little refactoring of keys handling (old solution don't work correctly in Qt5)
+* Don't create new empty tab on double click outside the tab bar
+* Full-text search: Highlight of the search results
+* Fix some crashes
+* A little improvement of regexp for html tags stripping
+* Dsl: A little improve of unmatched tags diagnostic
+* Add full-text search tuning tab to preferences dialog
+* Lupdate all translations, update Russian translation (by Abs62)
+* Updated French translation: Dialog, Proxy (by VirtualTam)
+* Update lt_LT.ts (by embar-)
+* Update romaji.cc (by bkt92)
+* Tajik Translation updated (by Victor Ibragimov)
+
 ## **1.5.0-RC-293-g75ed194**
 
 Date: ***12 April 2014*** 
