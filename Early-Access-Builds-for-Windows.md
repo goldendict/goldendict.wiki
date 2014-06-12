@@ -4,6 +4,40 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-394-g141703a**
+
+Date: ***12 June 2014*** 
+
+[Download (7z)](http://d-h.st/GvN)  
+[Download (zip)](http://www.mediafire.com/download/wbgugq84b3a4k42/GoldenDict-1.5.0-RC-394-g141703a_(QT_486)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/dwh80kplcl8uxbq/GoldenDict-1.5.0-RC-394-g141703a-Install.exe)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* **Add support for Epwing dictionaries**
+* Fix handling of wildcard symbol at first position in search line (issue #492)
+* A little change of default font size for Zim dictionaries
+* Zim: Fix new format links handling
+* Epwing: Map some more extra symbols
+* Epwing: Fix monochrome images, use unicode symbols instead of some extra symbol images
+* Epwing: Fix audio links, handling some non-standard decoration, refactor headwords retrieving
+* Epwing: Fix external fonts and some headwords
+* Full-text search: Fix storing enabled/disabled state (issue #489)
+* Fix typo in Russian translation
+* better icon path (by Virgil)
+* fix icon path (by Virgil)
+* Mac-specific: Fix popup window calling without modifiers pressed
+* Show clang compiler version in "About" window
+* Fixed activating link with <Enter>; fixed FullTextSearchDialog tab order; fixed switching between UI elements via shortcuts. (by Igor Kushnir)
+* Fix typo in Rissian translation
+* Add Macedonian Translation by Vladimir Gerovski
+* Updated French translation: Full Text Search (by VirtualTam)
+* Update zh_CN.ts (by Virgil)
+
 ## **1.5.0-RC-358-g6cb186a**
 
 Date: ***10 May 2014*** 
