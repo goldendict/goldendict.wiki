@@ -4,6 +4,37 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-424-g2f8b497**
+
+Date: ***19 Jule 2014*** 
+
+[Download (7z)](http://d-h.st/3iG)  
+[Download (zip)](http://www.mediafire.com/download/6oau99uka5pc731/GoldenDict-1.5.0-RC-424-g2f8b497_(QT_486)(Abs62).zip)  
+[Download (installer)](http://www.mediafire.com/download/1l7ievagsejcc8w/GoldenDict-1.5.0-RC-424-g2f8b497-Install.exe)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix play ADPCM wav files via internal player
+* **Add help system**
+* Allow to choose help language
+* Epwing: Use libeb search engine in addition to GD index search (issue #504)
+* Epwing: Create additional headwords separated by charset (issue #504)
+* Fix word search in case of escaped wildcard at first position
+* Dictionaries dialog: Show dictionaries number
+* Dictionaries dialog: Make dictionary name field in dictionary information selectable
+* Description for SDictionary dictionaries
+* Fix article header in "Modern" and "Lingoes-Blue" styles for very long dictionary names
+* Mac-specific: Fix for retina display
+* Update Russian translation
+* Update Korean translation (by Panho Ku)
+* Updated French translation (by VirtualTam)
+* Update lt_LT.ts (by embar)
+* Update zh_TW.ts (by wlhunag)
+
 ## **1.5.0-RC-394-g141703a**
 
 Date: ***12 June 2014*** 
