@@ -11,6 +11,7 @@ Date: ***19 Jule 2014***
 [Download (7z)](http://d-h.st/3iG)  
 [Download (zip)](http://www.mediafire.com/download/6oau99uka5pc731/GoldenDict-1.5.0-RC-424-g2f8b497_(QT_486)(Abs62).zip)  
 [Download (installer)](http://www.mediafire.com/download/1l7ievagsejcc8w/GoldenDict-1.5.0-RC-424-g2f8b497-Install.exe)  
+or download from [sourceforge.net](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
 
