@@ -4,6 +4,35 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-442-g83397ce**
+
+Date: ***27 November 2014*** 
+
+[Download (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-442-g83397ce_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-442-g83397ce_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-442-g83397ce-Install.exe/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* DSL: Exclude tags [s], [url], [video], [preview] from indexing for full-text search
+* Fix wiki relative image url (issue #544)
+* Log warning for too long headwords while indexing
+* Jump to dictionary when show word from dictionary headwords dialog
+* Show dictionary icon in the dictionary information and dictionary headwords dialogs
+* AARD: Fix handling of links with apostrophe inside
+* DSL: Handle [video] and [br] tags
+* Fix javascripts paths in mdict format aren't replaced, which leads to .js files won't be loaded (by Purling Nayuki)
+* ZIPS: Fix count of file names with non-ASCII characters
+* ZIP, ZIPS: Use also system locale codec to decode file names
+* ZIPS: Change handling of UTF-8 encoded file names
+* DSL: Fix accent tags in "<<...>>" references
+* Handle "audio" tag in Wiki-dictionaries to play sounds via GD player
+* Update Korean translation (by Panho Ku)
+
 ## **1.5.0-RC-424-g2f8b497**
 
 Date: ***19 Jule 2014*** 
