@@ -6,3 +6,5 @@
 * Turn on/off articles optionsl parts expanding for current tab: **Ctrl-8** / **Ctrl-\*(Numpad)**
 (in GoldenDict 1.0.1-313-g83bdb1d and later)
 * Switch to next/previous group: **Alt-PgDown** / **Alt-PgUp** (in GoldenDict 1.0.1-333-g8e4b384 and later)
+
+See additional shortcuts at http://goldendict.org/wiki/index.php/Hotkeys_(Shortcut_keys)
