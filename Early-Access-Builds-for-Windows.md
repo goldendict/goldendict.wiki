@@ -4,6 +4,32 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-459-g91bddcc**
+
+Date: ***9 February 2015*** 
+
+[Download (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-459-g91bddcc_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-459-g91bddcc_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-459-g91bddcc-Install.exe/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Slob: Fix indexing for full-text search
+* Slob: Support handling of TeX format formulas via mimetex.cgi
+* Slob: Add some log message
+* Add SLOB dictionaries support
+* Zim: update ZimDictionary::convert(), proper display (by jjzz)
+* Zim: Fix some links handling (issue #555)
+* update note on required Qt version, is now 4.6 on Windows because of use of QWebElement class (by Steve J)
+* Change sizing of dictionary description window in dictionaries dialog
+* Stardict: Handle <br> tags in dictionary decription
+* Fix unwanted re-enabling of indexing for full-text search after dictionaries rescanning via dictionaries dialog
+* Update Polish translation (by Grzegorz Karpowicz)
+
 ## **1.5.0-RC-442-g83397ce**
 
 Date: ***27 November 2014*** 
