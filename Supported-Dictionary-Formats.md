@@ -13,6 +13,7 @@ Goldendict supports many dictionary formats. The main formats are listed below. 
 9.     MDict dictionaries (<b>.mdd</b> and **.mdx** files) - Desktop version build 1.0.1-675-g487ba6b and later
 10.    Zim dictionaries (<b>.zim</b> files) - Desktop version build 1.5.0-RC-177-geb6ddfe and later. (Under Linux this feature is turned off by default. To turn it on use "qmake "CONFIG+=zim_support"" (liblzma-dev package required. Or take xz 5.0.5 sources from http://tukaani.org/xz/ and compile it).)
 11.    EPWING dictionaries - Desktop version build 1.5.0-RC-394-g141703a and later  
+12.    Slob dictionaries (<b>.slob</b> files) - Desktop version build 1.5.0-RC-459-g91bddcc and later. (Under Linux see remark for Zim dictionaries)
 
 # Audio pronunciation dictionary formats
 
