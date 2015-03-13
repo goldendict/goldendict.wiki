@@ -4,6 +4,29 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-468-gb19df25**
+
+Date: ***13 March 2015*** 
+
+[Download (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-468-gb19df25_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-468-gb19df25_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-468-gb19df25-Install.exe/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* DictServers: Show server database list in the dictionary info window
+* Refactor of expressions search via morphology suggestion
+* DictD: Fix some dictionary descriptions
+* Wiki's: Ignore SSL connection errors
+* Wiki's: Change default russian Wiki's url
+* Stardict: Add support for Pango Markup Language (sametypesequence=g)
+* Slob: A little more informative log message
+* Lupdate all translations, update Russian translation
+
 ## **1.5.0-RC-459-g91bddcc**
 
 Date: ***9 February 2015*** 
