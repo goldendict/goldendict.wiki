@@ -4,6 +4,31 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-482-g8717a56**
+
+Date: ***25 June 2015*** 
+
+[Download (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-482-g8717a56_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-482-g8717a56_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-482-g8717a56-Install.exe/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* MediaWiki engine: Fix resource urls for SSL connection (issue #609)
+* Zim: Fix links with char '/'
+* Block "Preferences" dialog shortcuts inside hotkey input lines (fix issue #589)
+* DSL: Fix escaped symbols handling in <<...>> tag
+* Fix crash if configuration saving failed
+* Show headwords from dictionaries setup dialog in modal mode
+* Zim: Ignore "background-color" style attribute in "body" tag
+* Replace reserved characters when make filename to save article
+* Update Vietnamese translation for GoldenDict 1.5 (by Tran Dinh Anh Tuan)
+* Update French translation (by VirtualTam)
+
 ## **1.5.0-RC-468-gb19df25**
 
 Date: ***13 March 2015*** 
