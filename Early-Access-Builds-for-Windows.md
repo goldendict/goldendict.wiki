@@ -4,6 +4,33 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-496-g8ac7edd**
+
+Date: ***16 October 2015*** 
+
+[Download (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-496-g8ac7edd_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-496-g8ac7edd_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-496-g8ac7edd-Install.exe/download)  
+
+[Qt 5.5.1-based build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-565-ge24de4d_%28QT_551%29.7z/download)  
+[Qt 5.5.1-based 64-bit build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-565-ge24de4d_%28QT_551%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.5.1</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Limit headword length in article context menu
+* Win-specific: Modify global hotkeys handling.
+* MDict: Support encrypted keyword index (by Zhe Wang)
+* Allow search of audio files in sound dictionaries for Xdxf and Stardict-xdxf dictionaries
+* Wiki: Fix some links handling (issue #615)
+* XDXF: Fix handling of "revision" attribute and "iref" tag
+* Fix internal links conversion for saving mode "html only"
+* Convert internal links while saving article to html
+* more accurate hebrew character translation (by gnudles)
+
 ## **1.5.0-RC-482-g8717a56**
 
 Date: ***25 June 2015*** 
