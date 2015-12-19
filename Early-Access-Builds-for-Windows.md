@@ -4,6 +4,35 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-517-g38adb08**
+
+Date: ***19 December 2015*** 
+
+[Download (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-517-g38adb08_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-517-g38adb08_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-517-g38adb08-Install.exe/download)  
+
+[Qt 5.5.1-based build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-594-gb1f4795_%28QT_551%29.7z/download)  
+[Qt 5.5.1-based 64-bit build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-594-gb1f4795_%28QT_551%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.5.1</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Slob: Fix some parsing errors (issue #648)
+* Slob: Handle some TeX commands which don't supported by mimetex.cgi (issue #649)
+* A little update of help files
+* Prevent lost focus on main tab widget when close tab
+* Aard: Handle inter-article anchors
+* Show now indexing for full-text search dictionary name in status line (issue #640)
+* Wiki: Handle inter-article anchors
+* MDict: Fix links handling
+* Slob: Handle inter-article anchors
+* MDict: Handle inter-article anchors
+* Lupdate all translations, update Russian translation
+
 ## **1.5.0-RC-496-g8ac7edd**
 
 Date: ***16 October 2015*** 
