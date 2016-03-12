@@ -1,10 +1,10 @@
 (build 1.5.0-RC-224 and later)
 
 Next GoldenDict parameters now can be adjusted only via manual config file editing.  
-IMPORTANT: _Any manual editing of the config file must be performed only when GoldenDict don't launched._
+IMPORTANT: _Any manual editing of the config file must be performed only when GoldenDict isn't launched._
 
 ### maxPictureWidth
-This parameter set maximum picture width in DSL dictionaries. Images larger then this parameter will be resized to this width. Left mouse click on such resized picture will open new tab with full-size image. If parameter is set to 0 any images will not be resized.  
+This parameter sets maximum picture width in DSL dictionaries. Images larger then this parameter will be resized to this width. Left mouse click on such resized picture will open new tab with full-size image. If parameter is set to 0 any images will not be resized.  
 Default value: 0 (No image resizing)
 
 ### maxHeadwordSize
