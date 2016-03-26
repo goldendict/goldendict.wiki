@@ -4,6 +4,32 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC-524-g5ac2871**
+
+Date: ***26 March 2016*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-524-g5ac2871_%28QT_486%29%28Abs62%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-524-g5ac2871_%28QT_486%29%28Abs62%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-524-g5ac2871-Install.exe/download)  
+
+[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-604-gb99a02f_%28QT_560%29.7z/download)  
+[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-604-gb99a02f_%28QT_560%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.0</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Stardict: Handle links with anchors for "sametypesequence=h" format
+* MDict: Fix some scripts handling
+* Stardict: Handle local url's in loaded .css
+* Use locale- and platform-dependent comparison when sorting dictionaries (issue #676)
+* Fix compilation with last FFMpeg versions (issue #673)
+* Increase upper limit of the history size (issue #667)
+* Fix bug in full-text search in "RegExp" mode
+* Win-specific: Update OpenCC library
+
 ## **1.5.0-RC-517-g38adb08**
 
 Date: ***19 December 2015*** 
