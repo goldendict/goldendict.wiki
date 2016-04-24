@@ -4,6 +4,138 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **GoldenDict 1.5.0-RC-547/635**
+
+Date: ***24 April 2016*** 
+
+[Download 64-bit Intel version (no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](http://www.mediafire.com/download/x9zjzw9bqpsh1l1/GoldenDict-1.5.0-RC-635-g6f04427%28Qt_560%29.dmg)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Add support for Epwing dictionaries
+* Add SLOB dictionaries support
+* Add ZIM format support (issue #267)
+* DICT protocol support
+* Implement full-text search
+* Allow wildcards in the input line (issue #24)
+* Show all headwords for selected dictionary
+* Possibility to log GD console messages into file "gd_log.txt" in GD config directory. Activated by "--log-to-file" key in command line.
+* Fix crash at quit while some network queries still active
+* Stardict: Handle urls in .css like in .mdx
+* DictD: Fix handling of some links
+* Dict servers: Fix handling of some links
+* MDict: Handle local url's in loaded .css
+* Fix LangCoder for three characters language codes
+* Stardict: Handle links with anchors for "sametypesequence=h" format
+* MDict: Fix some scripts handling
+* Use locale- and platform-dependent comparison when sorting dictionaries
+* Increase upper limit of the history size (issue #667)
+* Fix bug in full-text search in "RegExp" mode
+* Slob: Fix some parsing errors (issue #648)
+* Slob: Handle some TeX commands which don't supported by mimetex.cgi (issue #649)
+* Prevent lost focus on main tab widget when close tab
+* Aard: Handle inter-article anchors
+* Show now indexing for full-text search dictionary name in status line (issue #640)
+* Wiki: Handle inter-article anchors
+* MDict: Fix links handling
+* Slob: Handle inter-article anchors
+* MDict: Handle inter-article anchors
+* Support conversion between simplified and traditional Chinese characters (by Zhe Wang)
+* Limit headword length in article context menu
+* MDict: Fix parsing of MDict format version < 2.0 (by Zhe Wang)
+* MDict: Support encrypted keyword index (by Zhe Wang)
+* Allow search of audio files in sound dictionaries for Xdxf and Stardict-xdxf dictionaries
+* XDXF: Fix handling of "revision" attribute and "iref" tag
+* Convert internal links while saving article to html
+* more accurate hebrew character translation (by gnudles)
+* MediaWiki engine: Fix resource urls for SSL connection (issue #609)
+* Zim: Fix links with char '/'
+* Block "Preferences" dialog shortcuts inside hotkey input lines (fix issue #589)
+* DSL: Fix escaped symbols handling in <<...>> tag
+* Fix crash if configuration saving failed
+* Show headwords from dictionaries setup dialog in modal mode
+* Zim: Ignore "background-color" style attribute in "body" tag
+* Update Vietnamese translation for GoldenDict 1.5 (by Tran Dinh Anh Tuan)
+* DictServers: Show server database list in the dictionary info window
+* Refactor of expressions search via morphology suggestion
+* Wiki's: Ignore SSL connection errors
+* Stardict: Add support for Pango Markup Language (sametypesequence=g)
+* Slob: Fix indexing for full-text search
+* Slob: Support handling of TeX format formulas via mimetex.cgi
+* Epwing: Fix movies handling (issue #547)
+* Jump to dictionary when show word from dictionary headwords dialog
+* ZIPS: Fix count of file names with non-ASCII characters
+* ZIP, ZIPS: Use also system locale codec to decode file names
+* ZIPS: Change handling of UTF-8 encoded file names
+* Handle "audio" tag in Wiki-dictionaries to play sounds via GD player
+* Fix play ADPCM wav files via internal player
+* Epwing: Handle different encodings while search via libeb engine
+* Epwing: Use libeb search engine in addition to GD index search (issue #504)
+* Fix word search in case of escaped wildcard at first position
+* Dictionaries dialog: Show dictionaries number
+* Add help system
+* Mac-specific: Fix for retina display
+* Zim: Fix new format links handling
+* Mac-specific: Fix popup window calling without modifiers pressed
+* Fixed activating link with <Enter>; fixed FullTextSearchDialog tab order; fixed switching between UI elements via shortcuts. (by Igor Kushnir)
+* Scan popup: Fix filling of suggestion list when muted dictionaries are presented
+* DSL: Fix headwords normalizing
+* DSL: Fix case of several headwords per one insided card
+* Don't create new empty tab on double click outside the tab bar
+* Full-text search: Highlight of the search results
+* Fix some crashes
+* Dsl: A little improve of unmatched tags diagnostic
+* Full-text search: Fix case of inside cards in DSL
+* Add full-text search tuning tab to preferences dialog
+* Fix history saving while system shutdown
+* Add proxy authentication dialog
+* Add system proxy choose in preferences
+* Fix case of non-ASCII symbols in path for sound directories
+* Fix set of symbols [...] handling in the input line
+* Add Ctrl+D shortcut to switch to dictionary headwords dialog
+* DSL: Strip unsorted parts in links to insided cards
+* Show native identifiers for key modifiers
+* Dsl: Fix some pictures resizing
+* Fix scroll gesture handling
+* Don't jump to dictionary when new page opens in background
+* Sound directories: Show file names with extension if short name corresponds more than one file
+* Handle some touch screen gestures in scan popup window
+* Handle some touch screen gestures in article view window
+* Add config file option for track clipboard changes
+* Warning in log for duplicated dictionaries ID
+* Fix exception handling at article save
+* Fix unhandled exceptions at resources loading
+* Update suggestion list after group content editing (issue #406)
+* Zim: Split files support
+* Handle some unhandled exceptions in index search
+* Customize info.plist to add key to use font auto-scaling in OS X. This should at least fix the blurry texts in Macs with retina display support (issue #264) (by Julian Depetris Chauvin)
+* Update belarusian translation (by Maksim Tomkowicz)
+* Update Qt Italian translation (by Julian Depetris Chauvin)
+* Add Qt Lithuanian translation (by Julian Depetris Chauvin)
+* Update Ukrainian translation by Korostil Daniel. (by Julian Depetris Chauvin)
+* Update German translation by Daniel Kaneider
+* Serbian translation by ozzii (issue #388) (by Tvangeste)
+* Created sv.ts (by Mikael Hiort af Ornäs)
+* Add Swedish translation by Lakrits (by Julian Depetris Chauvin)
+* Add Turkmen translation by Berdy (by Julian Depetris Chauvin)
+* Arabic translation of GoldenDict (by Mosaab Alzoubi)
+* Update Greek translation by jennie (by Julian Depetris Chauvin)
+* Update sk_SK.ts (by zdenop)
+* Add Persian translation by Noori
+* Add Macedonian Translation by Vladimir Gerovski
+* Tajik Translation updated (by Victor Ibragimov)
+* Update zh_TW.ts (by 黃文龍)
+* Update lt_LT.ts (by embar-)
+* Update Korean translation (by Panho Ku)
+* Update Polish translation (by Grzegorz Karpowicz)
+* Update Vietnamese translation for GoldenDict 1.5 (by Tran Dinh Anh Tuan)
+* Update French translation (by VirtualTam)
+* Lupdate all translations, update Russian translation
+
 ## **GoldenDict 1.5.0-RC-114-gbb8f14e**
 
 Date: ***10 August 2013*** 
