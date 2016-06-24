@@ -4,6 +4,36 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-21-gdb6f369**
+
+Date: ***24 June 2016*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-21-gdb6f369_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-21-gdb6f369_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-21-gdb6f369-Install.exe/download)  
+
+[Qt 5.6.1-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-21-gdb6f369_%28QT_561%29.7z/download)  
+[Qt 5.6.1-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-21-gdb6f369_%28QT_561%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.1</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Slob: Fix decompressing of data in bzip2 format
+* Websites: Add alternative loading method
+* Wiki: Fix some image urls
+* XDXF: Fix reading for non-Latin charactera while compiled with Qt 5.x
+* Fix crash while wildcard search in empty dictionaries
+* Epwing: Fix some images handling while compiled with Qt 4.x (issue #707)
+* Stardict: Fix dictionary description handling
+* Fix case of unclosed <span> tags in articles
+* Fix links with anchor while save article to file
+* MDict: Fix handling of anchors like "<a id="xxx">
+* Update help files
+* Lupdate all translations, update Russian translation
+
 ## **1.5.0-RC2**
 
 Date: ***01 May 2016*** 
@@ -12,8 +42,8 @@ Date: ***01 May 2016***
 [Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2_%28QT_486%29%28Abs62%29.zip/download)  
 [Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-Install.exe/download)  
 
-[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC2_%28QT_560%29.7z/download)  
-[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC2_%28QT_560%29%2864bit%29.7z/download)  
+[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2_%28QT_560%29.7z/download)  
+[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2_%28QT_560%29%2864bit%29.7z/download)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.0</font>**) libs.
 
@@ -39,8 +69,8 @@ Date: ***09 April 2016***
 [Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-533-g5ff9838_%28QT_486%29%28Abs62%29.zip/download)  
 [Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-533-g5ff9838-Install.exe/download)  
 
-[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-616-g5731349_%28QT_560%29.7z/download)  
-[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-616-g5731349_%28QT_560%29%2864bit%29.7z/download)  
+[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC-616-g5731349_%28QT_560%29.7z/download)  
+[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC-616-g5731349_%28QT_560%29%2864bit%29.7z/download)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.0</font>**) libs.
 
@@ -64,8 +94,8 @@ Date: ***26 March 2016***
 [Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-524-g5ac2871_%28QT_486%29%28Abs62%29.zip/download)  
 [Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-524-g5ac2871-Install.exe/download)  
 
-[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-604-gb99a02f_%28QT_560%29.7z/download)  
-[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-604-gb99a02f_%28QT_560%29%2864bit%29.7z/download)  
+[Qt 5.6.0-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC-604-gb99a02f_%28QT_560%29.7z/download)  
+[Qt 5.6.0-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC-604-gb99a02f_%28QT_560%29%2864bit%29.7z/download)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.0</font>**) libs.
 
@@ -90,8 +120,8 @@ Date: ***19 December 2015***
 [Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-517-g38adb08_%28QT_486%29%28Abs62%29.zip/download)  
 [Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-517-g38adb08-Install.exe/download)  
 
-[Qt 5.5.1-based build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-594-gb1f4795_%28QT_551%29.7z/download)  
-[Qt 5.5.1-based 64-bit build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-594-gb1f4795_%28QT_551%29%2864bit%29.7z/download)  
+[Qt 5.5.1-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC-594-gb1f4795_%28QT_551%29.7z/download)  
+[Qt 5.5.1-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC-594-gb1f4795_%28QT_551%29%2864bit%29.7z/download)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.5.1</font>**) libs.
 
@@ -119,8 +149,8 @@ Date: ***16 October 2015***
 [Download (zip)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-496-g8ac7edd_%28QT_486%29%28Abs62%29.zip/download)  
 [Download (installer)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC-496-g8ac7edd-Install.exe/download)  
 
-[Qt 5.5.1-based build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/GoldenDict-1.5.0-RC-565-ge24de4d_%28QT_551%29.7z/download)  
-[Qt 5.5.1-based 64-bit build (7z)](http://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based%28experimental%29/64bit/GoldenDict-1.5.0-RC-565-ge24de4d_%28QT_551%29%2864bit%29.7z/download)  
+[Qt 5.5.1-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC-565-ge24de4d_%28QT_551%29.7z/download)  
+[Qt 5.5.1-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC-565-ge24de4d_%28QT_551%29%2864bit%29.7z/download)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.5.1</font>**) libs.
 
