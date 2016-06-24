@@ -4,6 +4,31 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **GoldenDict 1.5.0-RC2-21-gdb6f369**
+
+Date: ***24 June 2016*** 
+
+[Download 64-bit Intel version (no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-21-gdb6f369%28Qt_561%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Slob: Fix decompressing of data in bzip2 format
+* Websites: Add alternative loading method
+* Wiki: Fix some image urls
+* XDXF: Fix reading for non-Latin charactera while compiled with Qt 5.x
+* Fix crash while wildcard search in empty dictionaries
+* Epwing: Fix some images handling while compiled with Qt 4.x (issue #707)
+* Stardict: Fix dictionary description handling
+* Fix case of unclosed <span> tags in articles
+* Fix links with anchor while save article to file
+* MDict: Fix handling of anchors like "<a id="xxx">
+* Update help files
+* Lupdate all translations, update Russian translation
+
 ## **GoldenDict 1.5.0-RC-547/635**
 
 Date: ***24 April 2016*** 
