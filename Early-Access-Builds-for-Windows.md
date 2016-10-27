@@ -4,6 +4,36 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-36-gc689487**
+
+Date: ***27 October 2016*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-36-gc689487_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-36-gc689487_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-36-gc689487-Install.exe/download)  
+
+[Qt 5.6.2-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-36-gc689487_%28QT_562%29.7z/download)  
+[Qt 5.6.2-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-36-gc689487_%28QT_562%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.2</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Win-specific: Update OpenCC library
+* MDict: Fix handling of external links to images (issue #761)
+* Slob: Handle some more TeX commands which don't supported by mimetex.cgi
+* Slob: Fix TeX equations handling via mimetex.cgi for latest Wiki's
+* Fix display of abbreviations contained '-' character
+* Win-specific: Fix reading of uncompressed text format files larger then 2 Gb
+* Websites: Fix some encoding recognition errors when compiled with Qt 4.x
+* DSL: Handle relative links to local file in [url] tag
+* Epwing: Handle one more exception while open dictionary
+* Ignore SSL error while loading resources
+* Update zh_TW.ts (by kyleskimo)
+* Update lt_LT.ts (by embar-)
+
 ## **1.5.0-RC2-21-gdb6f369**
 
 Date: ***24 June 2016*** 
