@@ -4,6 +4,29 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **GoldenDict 1.5.0-RC2-36-gc689487**
+
+Date: ***28 October 2016*** 
+
+[Download 64-bit Intel version (no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-36-gc689487%28Qt_562%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.2</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* MDict: Fix handling of external links to images (issue #761)
+* Slob: Handle some more TeX commands which don't supported by mimetex.cgi
+* Slob: Fix TeX equations handling via mimetex.cgi for latest Wiki's
+* Fix display of abbreviations contained '-' character
+* Websites: Fix some encoding recognition errors when compiled with Qt 4.x
+* DSL: Handle relative links to local file in [url] tag
+* Epwing: Handle one more exception while open dictionary
+* Ignore SSL error while loading resources
+* Update zh_TW.ts (by kyleskimo)
+* Update lt_LT.ts (by embar-)
+
 ## **GoldenDict 1.5.0-RC2-21-gdb6f369**
 
 Date: ***24 June 2016*** 
