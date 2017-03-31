@@ -4,6 +4,40 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-85-g473cb2b**
+
+Date: ***31 March 2017*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-85-g473cb2b_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-85-g473cb2b_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-85-g473cb2b-Install.exe/download)  
+
+[Qt 5.6.2-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-85-g473cb2b_%28QT_562%29.7z/download)  
+[Qt 5.6.2-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-85-g473cb2b_%28QT_562%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.2</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Add support for GLS (Babylon source) format
+* Websites: Fix custom icons
+* Websites(Qt 5.2+): Ignore X-Frame-Options header like in Qt 4.x
+* Slob: Fix handling of links to external resources
+* Send image to external viewer by double click
+* Add command line parameters "--group-name" and "--popup-group-name"
+* Add option to enable/disable search via synonyms
+* Qt5: Fix retrieving words with '%' char
+* DSL: Handle "id" and "name" attributes in "lang" tag
+* MDict: Fix handling of links with '/' symbol (issue #771)
+* Lupdate all translations, update Russian translation
+* Updated Tajik Translation (by Victor Ibragimov)
+* Update lt_LT.ts (by embar-)
+* Add Esperanto translation (by Nikolay Korotkiy)
+* Add Finnish translation (by Nikolay Korotkiy)
+* Update Italian translation (by Daniele Di Pisa)
+
 ## **1.5.0-RC2-36-gc689487**
 
 Date: ***27 October 2016*** 
