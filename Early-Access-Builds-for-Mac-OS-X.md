@@ -8,9 +8,11 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 Date: ***31 March 2017*** 
 
-[Download 64-bit Intel version (no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-85-g473cb2b%28Qt_562%29.dmg/download)
+[Download 64-bit Intel version (Qt 5.6.2, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-85-g473cb2b%28Qt_562%29.dmg/download)
 
-This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.2</font>** libs.
+[Download 64-bit Intel version (Qt 5.8.0, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-85-g473cb2b%28Qt_580%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.2</font>** or **<font color=#FF0000>5.8.0</font>** libs.
 
 Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
 
