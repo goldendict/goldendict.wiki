@@ -4,6 +4,46 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-135-g58e41fe**
+
+Date: ***17 May 2017*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-135-g58e41fe-Install.exe/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-135-g58e41fe_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-135-g58e41fe-Install.exe/download)  
+
+[Qt 5.6.2-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-135-g58e41fe_%28QT_562%29.7z/download)  
+[Qt 5.6.2-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-135-g58e41fe_%28QT_562%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.2</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix stray main menu activation when Alt+D is pressed while translate line already have focus
+* Full-text search: Fix search of headwords with quotes
+* Stardict: Fix handling of some HTML attributes in the upper case (issue #846)
+* Add tooltips to word list in search pane
+* Fix some "incorrect sRGB profile" warnings in log
+* Preserve dictionaries order while add several dictionaries to group
+* Add option for turn on/off confirmation for favorites items deletion
+* Add "Add to Favorites" button to scan popup window
+* Add "Favorites" feature
+* Xdxf: Fix empty tags conversion
+* A little optimization for resources search
+* Refactor resource downloading
+* Add "gdvideo://" scheme to saved resources
+* Don't show "failed to download" error message while saving resources like "gdau://search/..."
+* Fix handling of .zips files
+* For full-text search in article disable "Next" button if only one match found
+* Add support for split zip files
+* Don't show some context menu items for selection with spaces only
+* Update help system 
+* Lupdate all translations, update Russian translation
+* Update lt_LT.ts (by embar-)
+* locale: complete zh_CN translation. (by Boyuan Yang)
+
 ## **1.5.0-RC2-85-g473cb2b**
 
 Date: ***31 March 2017*** 
