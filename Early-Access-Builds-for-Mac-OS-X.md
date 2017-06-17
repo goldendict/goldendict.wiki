@@ -4,6 +4,43 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-135-g58e41fe**
+
+Date: ***17 May 2017*** 
+
+[Download 64-bit Intel version (Qt 5.6.2, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-135-g58e41fe%28Qt_562%29.dmg/download)
+
+[Download 64-bit Intel version (Qt 5.8.0, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-135-g58e41fe%28Qt_580%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.2</font>** or **<font color=#FF0000>5.8.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix stray main menu activation when Alt+D is pressed while translate line already have focus
+* Full-text search: Fix search of headwords with quotes
+* Stardict: Fix handling of some HTML attributes in the upper case (issue #846)
+* Add tooltips to word list in search pane
+* Fix some "incorrect sRGB profile" warnings in log
+* Preserve dictionaries order while add several dictionaries to group
+* Add option for turn on/off confirmation for favorites items deletion
+* Add "Add to Favorites" button to scan popup window
+* Add "Favorites" feature
+* Xdxf: Fix empty tags conversion
+* A little optimization for resources search
+* Refactor resource downloading
+* Add "gdvideo://" scheme to saved resources
+* Don't show "failed to download" error message while saving resources like "gdau://search/..."
+* Fix handling of .zips files
+* For full-text search in article disable "Next" button if only one match found
+* Add support for split zip files
+* Don't show some context menu items for selection with spaces only
+* Update help system 
+* Lupdate all translations, update Russian translation
+* Update lt_LT.ts (by embar-)
+* locale: complete zh_CN translation. (by Boyuan Yang)
+
 ## **GoldenDict 1.5.0-RC2-85-g473cb2b**
 
 Date: ***31 March 2017*** 
