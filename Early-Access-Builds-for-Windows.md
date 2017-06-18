@@ -6,7 +6,7 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 ## **1.5.0-RC2-135-g58e41fe**
 
-Date: ***17 May 2017*** 
+Date: ***17 June 2017*** 
 
 [Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-135-g58e41fe-Install.exe/download)  
 [Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-135-g58e41fe_%28QT_486%29.zip/download)  
