@@ -6,7 +6,7 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 ## **1.5.0-RC2-135-g58e41fe**
 
-Date: ***17 May 2017*** 
+Date: ***17 June 2017*** 
 
 [Download 64-bit Intel version (Qt 5.6.2, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-135-g58e41fe%28Qt_562%29.dmg/download)
 
