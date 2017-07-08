@@ -4,6 +4,32 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-152-gecdec2b**
+
+Date: ***08 Jule 2017*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-152-gecdec2b_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-152-gecdec2b_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-152-gecdec2b-Install.exe/download)  
+
+[Qt 5.6.2-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-152-gecdec2b_%28QT_562%29.7z/download)  
+[Qt 5.6.2-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-152-gecdec2b_%28QT_562%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.2</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Bgl: Fix conversion for Eastern European encoding
+* Update hunspell library to version 1.6.1
+* Update libtiff to version 4.0.8
+* Dsl: Allow dsl tags before subcard '@' sign
+* Dsl: Handle unescaped '@' symbols
+* Fix some log messages
+* Fix wildcards search for very short dictionaries
+* Fix displaying of some interface styles
+
 ## **1.5.0-RC2-135-g58e41fe**
 
 Date: ***17 June 2017*** 
