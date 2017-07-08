@@ -4,6 +4,29 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-152-gecdec2b**
+
+Date: ***08 Jule 2017*** 
+
+[Download 64-bit Intel version (Qt 5.6.2, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-152-gecdec2b%28Qt_562%29.dmg/download)
+
+[Download 64-bit Intel version (Qt 5.8.0, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-152-gecdec2b%28Qt_580%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.2</font>** or **<font color=#FF0000>5.8.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Bgl: Fix conversion for Eastern European encoding
+* Update hunspell library to version 1.6.1
+* Update libtiff to version 4.0.8
+* Dsl: Allow dsl tags before subcard '@' sign
+* Dsl: Handle unescaped '@' symbols
+* Fix some log messages
+* Fix wildcards search for very short dictionaries
+* Fix displaying of some interface styles
+
 ## **1.5.0-RC2-135-g58e41fe**
 
 Date: ***17 June 2017*** 
