@@ -4,6 +4,36 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-170-g4c1dd16**
+
+Date: ***29 Jule 2017*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-170-g4c1dd16_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-170-g4c1dd16_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-170-g4c1dd16-Install.exe/download)  
+
+[Qt 5.6.2-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-170-g4c1dd16_%28QT_562%29.7z/download)  
+[Qt 5.6.2-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-170-g4c1dd16_%28QT_562%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.6.2</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix possible overlap in built-in article-style.css (issue #832)
+* DSL: Handle round brackets while full-text search
+* Add option to ignore words order while full-text search
+* Increase number of visible items in groups combobox (issue #758)
+* ScanPopup: Change font size for translate line and word list synchronously with main window
+* ScanPopup: Add button to stay over all other windows (issue #659)
+* Slob: Increase scale for MathJax SVG and HTML-CSS output
+* Slob: Fix handling of some TeX equations via mimetex.cgi (issue #657)
+* Dsl: Add support for "#SOUND_DICTIONARY" directive
+* Update iconv library to version 1.15
+* Lupdate all translations, update Russian translation
+* Update help system
+
 ## **1.5.0-RC2-152-gecdec2b**
 
 Date: ***08 Jule 2017*** 
