@@ -4,6 +4,30 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-188-g801ab72**
+
+Date: ***06 October 2017*** 
+
+[Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-188-g801ab72%28Qt_563%29.dmg/download)
+
+[Download 64-bit Intel version (Qt 5.8.0, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-188-g801ab72%28Qt_580%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.3</font>** or **<font color=#FF0000>5.8.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* DSL: Trim whitespaces while replace tilde
+* Update data for OpenCC library
+* A little refactor for show/hide completion list in the translate box
+* Forvo: order pronunciations by rate, high rated first (by Nikolay Korotkiy)
+* Fix headwords search for case of wildcard in the first position
+* Stardict: format output of Powerword dicts (by zarelaky)
+* Fix full-text search for case of partially matched sequence
+* Update zh_TW.ts (by kyleskimo)
+* Complete zh_CN translation (by Boyuan Yang)
+
 ## **1.5.0-RC2-170-g4c1dd16**
 
 Date: ***29 Jule 2017*** 
