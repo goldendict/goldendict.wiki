@@ -4,6 +4,45 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-254-gbd95948**
+
+Date: ***24 March 2018*** 
+
+[Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-254-gbd95948%28Qt_563%29.dmg/download)
+
+[Download 64-bit Intel version (Qt 5.8.0, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-254-gbd95948%28Qt_580%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.3</font>** or **<font color=#FF0000>5.8.0</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Hunspell: Strip comments while search base form of word
+* DSL: Warnings about unknown and unfinished tags
+* Increase limit of node elements while build index
+* A little optimization of read data from network
+* Wiki: Fix handling of url's without urls scheme
+* Wiki: Fix parsing of "audio" tags (issue #967)
+* DSL: Expand tildes while full-text search
+* Full-test search: Use dictionary-specific articles sorting while search
+* Zim: Sort articles by cluster number while full-text indexing
+* Zim: Add some caching for multi-elements clusters
+* Update lzma library to version 5.2.3
+* Full-text search: A little code optimization
+* Full-text search: A little optimization for memory allocation
+* Full-text search: More fast interrupt of search
+* Slob: Fix threads synchronization while full-text indexing
+* DSL: Fix full-text indexing for case of unsorted parts in headword
+* Fix comments stripping while CSS isolation
+* Qt5: Use QRegularExpression instead of QRegExp in many cases
+* Use Alt+LClick in the "Found in Dictionaries" pane as LClick in the Dictionaries bar
+* Wiki: Fix work with headwords containing the '+' sign
+* Fix subpage links in MediaWiki (by Igor Kushnir)
+* Fix one warning in log
+* Update help system
+* Update zh_TW.ts (by kyleskimo)
+
 ## **1.5.0-RC2-209-gfe9312e**
 
 Date: ***10 December 2017*** 
