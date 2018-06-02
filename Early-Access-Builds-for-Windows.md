@@ -4,6 +4,45 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-311-g15062f7**
+
+Date: ***02 June 2018*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-311-g15062f7_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-311-g15062f7_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-311-g15062f7-Install.exe/download)  
+
+[Qt 5.9.5-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-311-g15062f7_%28QT_595%29.7z/download)  
+[Qt 5.9.5-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-311-g15062f7_%28QT_595%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.9.5</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Hunspell: Fix handling of some dictionaries format (issue #1021)
+* DICT servers: Fix handling of multi-line phonetics (issue #1016)
+* Add a shortcut to focus scan popup's article view (by Igor Kushnir)
+* Programs: Handle BOM's for UTF-8 and UTF-16 encoding in programs output (issue #1003)
+* Improve X11 autostart behavior (by Igor Kushnir)
+* Fix autostart bug (by fixes)
+* Linux-specific: Add an option to disable scan popup inside Goldendict (by Igor Kushnir)
+* add possibility to use icon from system theme for tray icon (by Mohammadreza Abdollahzadeh)
+* Allow customizing unpinned scan popup window flags on X11 with Qt5 (by Igor Kushnir)
+* Full-text search: Allow ignore diacritics while search
+* Mdx: Fix resource files indexing (issue #971)
+* Add ".webm" extension to known video types
+* Add QMediaPlayer internal player back end (Qt5 only) (by Igor Kushnir)
+* Implement "inactive dictionaries" feature for all groups (issue #984)
+* Save popup window configuration without it destroying
+* Refactor quit/end-of-session handling
+* Save Favorites inside commitData()
+* Run a single external audio player process at a time (by Igor Kushnir)
+* Update help system
+* Lupdate all translations, update Russian translation
+* Update zh_CN translation. (by Boyuan Yang)
+
 ## **1.5.0-RC2-254-gbd95948**
 
 Date: ***24 March 2018*** 
