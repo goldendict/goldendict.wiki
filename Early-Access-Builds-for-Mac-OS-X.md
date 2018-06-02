@@ -4,6 +4,42 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-311-g15062f7**
+
+Date: ***01 June 2018*** 
+
+[Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/goldendict-1.5.0-RC2-311-g15062f7%28Qt_563%29.dmg/download)
+
+[Download 64-bit Intel version (Qt 5.9.5, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/goldendict-1.5.0-RC2-311-g15062f7%28Qt_595%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.3</font>** or **<font color=#FF0000>5.9.5</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Hunspell: Fix handling of some dictionaries format (issue #1021)
+* DICT servers: Fix handling of multi-line phonetics (issue #1016)
+* Add a shortcut to focus scan popup's article view (by Igor Kushnir)
+* Programs: Handle BOM's for UTF-8 and UTF-16 encoding in programs output (issue #1003)
+* Improve X11 autostart behavior (by Igor Kushnir)
+* Fix autostart bug (by fixes)
+* Linux-specific: Add an option to disable scan popup inside Goldendict (by Igor Kushnir)
+* add possibility to use icon from system theme for tray icon (by Mohammadreza Abdollahzadeh)
+* Allow customizing unpinned scan popup window flags on X11 with Qt5 (by Igor Kushnir)
+* Full-text search: Allow ignore diacritics while search
+* Mdx: Fix resource files indexing (issue #971)
+* Add ".webm" extension to known video types
+* Add QMediaPlayer internal player back end (Qt5 only) (by Igor Kushnir)
+* Implement "inactive dictionaries" feature for all groups (issue #984)
+* Save popup window configuration without it destroying
+* Refactor quit/end-of-session handling
+* Save Favorites inside commitData()
+* Run a single external audio player process at a time (by Igor Kushnir)
+* Update help system
+* Lupdate all translations, update Russian translation
+* Update zh_CN translation. (by Boyuan Yang)
+
 ## **1.5.0-RC2-254-gbd95948**
 
 Date: ***24 March 2018*** 
