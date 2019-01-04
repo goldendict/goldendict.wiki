@@ -1,3 +1,5 @@
+![pic.1](https://i.imgur.com/AeTpo4n.png)
+
 0. Download *GoldenDict Dark Theme* edited by @ilius:
   - https://gist.github.com/ilius/5a2f35c79775267fbdb249493c041453/
 1. Open *GoldenDict* menu "Help → Configuration folder". A new folder will open with a path like this:
@@ -18,8 +20,6 @@
 8. If you use Linux, you also should enable some dark style for desktop via "Settings → Appearance" (depend on each Linux distributive). For example, enable `Blackbird` style for Linux desktop:
   - https://github.com/shimmerproject/Blackbird
 9. Relaunch *GoldenDict* to take effect! 🎉
-
-![pic.1](https://i.imgur.com/AeTpo4n.png)
 
 ## REFERENCE
 
