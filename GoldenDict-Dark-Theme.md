@@ -1,0 +1,25 @@
+0. Download *GoldenDict Dark Theme* edited by @ilius:
+  - https://gist.github.com/ilius/5a2f35c79775267fbdb249493c041453/
+1. Open *GoldenDict* menu "Help → Configuration folder". A new folder will open with a path like this:
+  - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\`
+  - for Linux — `/home/<account_name>/.goldendict/`
+2. Drag file `qt-style.css` into this folder.
+3. Then go to the sub-folder `styles`:
+  - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\styles\`
+  - for Linux — `/home/<account_name>/.goldendict/styles/`
+4. Create here a new folder and name it `dark-theme` (or whatever you like):
+  - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\styles\dark-theme\`
+  - for Linux — `/home/<account_name>/.goldendict/styles/dark-theme/`
+5. Put the `article-style.css` into this newly created folder.
+6. Open *GoldenDict* menu "Preferences... → Interface":
+6.1 Set "Add-on style" to `dark-theme`;
+6.2 Set "Display style" to `Default`.
+7. If you use Linux, you also should enable some dark style for desktop via "Settings → Appearance" (depend on each Linux distributive). For example, enable `Blackbird` style for Linux desktop:
+  - https://github.com/shimmerproject/Blackbird
+8. Relaunch *GoldenDict* to take effect! 🎉
+
+![pic.1](https://i.imgur.com/AeTpo4n.png)
+
+## REFERENCE
+
+- https://github.com/goldendict/goldendict/issues/719
