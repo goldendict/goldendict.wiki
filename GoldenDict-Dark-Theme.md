@@ -30,3 +30,4 @@
 ## REFERENCE
 
 - https://github.com/goldendict/goldendict/issues/719
+- https://github.com/WeibingChen17/Goldendict-Dark-Theme
