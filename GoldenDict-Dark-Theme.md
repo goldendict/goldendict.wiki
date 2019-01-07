@@ -1,6 +1,6 @@
-> ## “You don't know the power of the dark side.”
+> ## “― You don't know the power of the dark side.”
 >
-> © *Darth Vaider*, «Star Wars»
+> / © *Darth Vaider*, «Star Wars» /
 
 ![pic.1](https://i.imgur.com/AeTpo4n.png)
 
