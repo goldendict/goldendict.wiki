@@ -10,16 +10,13 @@
   - https://gist.github.com/ilius/5a2f35c79775267fbdb249493c041453/
 1. Open *GoldenDict* menu "Help → Configuration folder". A new folder will open with a path like this:
   - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\`
-        Windows 10 - `C:\Users\<account_name>\AppData\Roaming\GoldenDict\`
   - for Linux — `/home/<account_name>/.goldendict/`
 2. Drag file `qt-style.css` into this folder.
 3. Then go to the sub-folder `styles`:
   - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\styles\`
-        Windows 10 - `C:\Users\<account_name>\AppData\Roaming\GoldenDict\styles\`
   - for Linux — `/home/<account_name>/.goldendict/styles/`
 4. Create here a new folder and name it `dark-theme` (or whatever you like):
   - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\styles\dark-theme\`
-        Windows 10 - `C:\Users\<account_name>\AppData\Roaming\GoldenDict\styles\dark-theme\`
   - for Linux — `/home/<account_name>/.goldendict/styles/dark-theme/`
 5. Put the `article-style.css` into this newly created folder.
 6. Open *GoldenDict* menu "Preferences... → Interface":
