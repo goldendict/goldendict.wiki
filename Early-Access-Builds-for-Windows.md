@@ -4,6 +4,47 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-359-g9bae6d2**
+
+Date: ***16 March 2019*** 
+
+[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-359-g9bae6d2_%28QT_486%29.7z/download)  
+[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-359-g9bae6d2_%28QT_486%29.zip/download)  
+[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-359-g9bae6d2-Install.exe/download)  
+
+[Qt 5.12.1-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-359-g9bae6d2_%28QT_5121%29.7z/download)  
+[Qt 5.12.1-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-359-g9bae6d2_%28QT_5121%29%2864bit%29.7z/download)  
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.12.1</font>**) libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Wiki: Fix urls in "srcset" attribute (issue #1096)
+* Don't expand symlinks while load dictionaries
+* Win-specific: Add global hotkeys handling via low-level keyboard hook
+* Fix behavior while words list font resizing (issue #1109)
+* Fix some crashes (issue #1076)
+* Zim, Aard: Fix language recognition from three-letter codes
+* DictD: Fix dictionary name recognition for dictionaries from freedict.org (issue #1075)
+* DICT servers: Fix authentication (by Nikolay Korotkiy)
+* Request MIME type from DICT server (by Nikolay Korotkiy)
+* Favorites: Fix blocking of illegal move operations for Qt4 (issue #1059)
+* Full-text search: handle <q> tag as words break
+* Full-text search: handle more block tags
+* Full-text search: <hN> tag as line break
+* Handle %GDWORD% template while calling external editor
+* Mdx: Fix some extra anchors for Qt5-based build
+* Add option to ignore diacritics while articles search
+* Show #link as a tooltip instead of empty "Definition: " (by Igor Kushnir)
+* Update help system
+* Lupdate all translations, update Russian translation
+* Updated Finnish translations (by Nikolay Korotkiy)
+* Update Italian translation by Daniele Di Pisa
+* Update Simplified Chinese translation (by Boyuan Yang)
+* Update zh_TW.ts (by kyleskimo)
+
 ## **1.5.0-RC2-311-g15062f7**
 
 Date: ***02 June 2018*** 
