@@ -4,6 +4,28 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RC2-372-gc3ff15f**
+
+Date: ***27 April 2019*** 
+
+[Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-372-gc3ff15f%28Qt_563%29.dmg/download)
+
+[Download 64-bit Intel version (Qt 5.12.1, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-372-gc3ff15f%28Qt_5121%29.dmg/download)
+
+This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.3</font>** or **<font color=#FF0000>5.12.1</font>** libs.
+
+Detailed lists of changes is [here](https://github.com/goldendict/goldendict/commits/master).
+
+Most interesting changes (since the previous EA build):
+
+* Fix one more crash under Qt 5.12
+* XDXF: A little more handling for <ex> tag (issue #1135)
+* Support "[!a-x]" like construction while handling wildcards via QRegularExpression
+* Use QRegularExpression instead of QRegExp in dictionary headwords dialog under Qt 5.12 and later
+* Fix some more possibly crashes with Qt 5.12
+* Fix save/restore geometry for some dialogs under Qt 5.12
+* Safety menu sequence in dictionaries order window (by fixes)
+
 ## **1.5.0-RC2-359-g9bae6d2**
 
 Date: ***16 March 2019*** 
