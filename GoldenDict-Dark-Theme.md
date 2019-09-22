@@ -27,6 +27,16 @@
   - https://github.com/shimmerproject/Blackbird
 9. Relaunch *GoldenDict* to take effect! 🎉
 
+# [Optional] Arc Dark Theme
+
+![pic.2](https://i.imgur.com/DS1b40W.png)
+
+If you're looking for a dark theme with more modern design, you may want this Arc Dark Theme.
+
+0. Download *GoldenDict Arc Dark Theme* edited by @ManiaciaChao:
+  - https://gist.github.com/ilius/5a2f35c79775267fbdb249493c041453/
+1. The remaining steps are the same as above.
+
 ## REFERENCE
 
 - https://github.com/goldendict/goldendict/issues/719
