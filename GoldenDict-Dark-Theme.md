@@ -34,7 +34,7 @@
 If you're looking for a dark theme with more modern design, you may want this Arc Dark Theme.
 
 0. Download *GoldenDict Arc Dark Theme* edited by @ManiaciaChao:
-  - https://gist.github.com/ilius/5a2f35c79775267fbdb249493c041453/
+  - https://gist.github.com/ManiaciaChao/ddb14a09a12c95f134003bcd552dced4
 1. The remaining steps are the same as above.
 
 ## REFERENCE
