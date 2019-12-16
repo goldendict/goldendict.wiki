@@ -1,7 +1,12 @@
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS or RELEASE CANDIDATE builds, not the final releases.
 
+## **GoldenDict 1.5.0-git AppImage**
+
+Regular nightly builds for Linux now available as *AppImage* (portable package), built per each latest commit.
 
 ## **GoldenDict 1.5.0-RC-154-gc7cc9e4**
+
+- **Download 64-bit AppImage** - https://github.com/Abs62/goldendict/releases/tag/continuous
 
 Date: ***2 September 2013*** 
 
