@@ -4,9 +4,9 @@
 
 Regular nightly builds for Linux now available as *AppImage* (portable package), built per each latest commit.
 
-## **GoldenDict 1.5.0-RC-154-gc7cc9e4**
+* [**Download 64-bit AppImage**](https://github.com/Abs62/goldendict/releases/tag/continuous)
 
-- **Download 64-bit AppImage** - https://github.com/Abs62/goldendict/releases/tag/continuous
+## **GoldenDict 1.5.0-RC-154-gc7cc9e4**
 
 Date: ***2 September 2013*** 
 
