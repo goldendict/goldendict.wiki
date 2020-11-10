@@ -6,6 +6,8 @@ Date: ***10 November 2020***
 
 * [Download 64-bit Ubuntu-20.04 Portable](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-OCR-ubuntu-20.04-x64-20201105.tar.gz)
 
+Most interesting changes (different from official), please refer to: [Early-Repo](https://github.com/nonwill/goldendict/commits/master) and [Readme](https://nonwill.github.io/post/goldendict/)
+ 
 ## **GoldenDict 1.5.0-git AppImage**
 
 Regular nightly builds for Linux now available as *AppImage* (portable package), built per each latest commit.
