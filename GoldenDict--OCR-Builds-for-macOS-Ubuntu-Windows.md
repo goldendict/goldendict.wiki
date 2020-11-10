@@ -1,6 +1,6 @@
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/) or [github Issues(for ocr)](https://github.com/nonwill/goldendict/issues?q=is%3Aissue).
 
-## **2.1-2A16**
+## **++OCR 2.1-2A16**
 
 Date: ***10 November 2020*** 
 
