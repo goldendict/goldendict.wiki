@@ -13,6 +13,8 @@ Date: ***10 November 2020***
 [Qt 4.8.7-msvc2019-based 32-bit build (bz2)](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-4.8.7-msvc-16.7.6-x86.tar.bz2)  
 
 VC redist [x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) or [x86](https://aka.ms/vs/16/release/vc_redist.x86.exe) is required by [msvc](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) version.
+
+Most interesting changes (different from official), please refer to: [Early-Repo](https://github.com/nonwill/goldendict/commits/master) and [Readme](https://nonwill.github.io/post/goldendict/)
  
 ## **1.5.0-RC2-372-gc3ff15f**
 
