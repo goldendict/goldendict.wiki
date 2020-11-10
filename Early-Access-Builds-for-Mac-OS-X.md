@@ -8,15 +8,15 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 Date: ***10 November 2020*** 
 
-[Download 64-bit Intel version (Qt 5.9.9, no 32-bit support, no PPC support, OS X 10.13 High Sierra or later recommended)](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-macOS-10.13.6-x64-20201109.dmg)
+* [Download 64-bit Intel version (Qt 5.9.9, no 32-bit support, no PPC support, OS X 10.13 High Sierra or later recommended)](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-macOS-10.13.6-x64-20201109.dmg)
 
 ## **1.5.0-RC2-372-gc3ff15f**
 
 Date: ***27 April 2019*** 
 
-[Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-372-gc3ff15f%28Qt_563%29.dmg/download)
+* [Download 64-bit Intel version (Qt 5.6.3, no 32-bit Intel support, no PPC support, OS X 10.9 Mavericks or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-372-gc3ff15f%28Qt_563%29.dmg/download)
 
-[Download 64-bit Intel version (Qt 5.12.1, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-372-gc3ff15f%28Qt_5121%29.dmg/download)
+* [Download 64-bit Intel version (Qt 5.12.1, no 32-bit Intel support, no PPC support, OS X 10.12 Sierra or later recommended)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/MacOS/GoldenDict-1.5.0-RC2-372-gc3ff15f%28Qt_5121%29.dmg/download)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>5.6.3</font>** or **<font color=#FF0000>5.12.1</font>** libs.
 
