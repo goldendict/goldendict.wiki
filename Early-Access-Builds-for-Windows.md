@@ -4,6 +4,16 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **++OCR personal build**
+
+Date: ***10 November 2020*** 
+
+[Qt 5.9.9-msvc2019-based 64-bit build (bz2)](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-5.9.9-msvc-16.7.6-x64.tar.bz2)  
+[Qt 5.9.9-mingw32-based 32-bit build (bz2)](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-5.9.9-mingw-gcc10-x86.tar.bz2)  
+[Qt 4.8.7-msvc2019-based 32-bit build (bz2)](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-4.8.7-msvc-16.7.6-x86.tar.bz2)  
+
+VC redist [x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) or [x86](https://aka.ms/vs/16/release/vc_redist.x86.exe) is required by [msvc](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) version.
+ 
 ## **1.5.0-RC2-372-gc3ff15f**
 
 Date: ***27 April 2019*** 
