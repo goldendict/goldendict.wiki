@@ -1,4 +1,4 @@
-General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/) or [github Issues(for ocr)](https://github.com/nonwill/goldendict/issues?q=is%3Aissue).
+General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/) or [github Issues(for extra)](https://github.com/nonwill/goldendict/issues?q=is%3Aissue).
 
 ![](https://s3.ax1x.com/2020/11/12/Bv5IUO.gif)
 
