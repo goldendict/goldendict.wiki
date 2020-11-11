@@ -1,6 +1,6 @@
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/) or [github Issues(for ocr)](https://github.com/nonwill/goldendict/issues?q=is%3Aissue).
 
-[![BvhzOP.gif](https://s3.ax1x.com/2020/11/12/BvhzOP.gif)](https://imgchr.com/i/BvhzOP)
+![](https://s3.ax1x.com/2020/11/12/BvhzOP.gif)
 
 ## **++OCR 2.1-2A16**
 
