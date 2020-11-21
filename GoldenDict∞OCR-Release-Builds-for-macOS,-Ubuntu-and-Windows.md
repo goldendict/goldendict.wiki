@@ -7,7 +7,7 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 Date: ***10 November 2020*** 
 
 * [macOS 64-bit: Qt 5.9.9, no 32-bit support, no PPC support, OS X 10.13 High Sierra or later recommended](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-macOS-10.13.6-x64-20201109.dmg)
-* [Linux 64-bit: Qt 5.12.8, Portable build (gz), Ubuntu-20.04 x64 or later recommended](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-OCR-ubuntu-20.04-x64-20201105.tar.gz)  
+* [Linux 64-bit: Qt 5.12.8, Portable build (gz), Ubuntu-20.04 x64 or later recommended](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-OCR-ubuntu-20.04-x64-20201105-1.tar.gz)  
 * [Windows 64-bit: Qt 5.9.9, msvc2019, Portable build (bz2), Windows 7 sp1 x64 or later recommended](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-5.9.9-msvc-16.7.6-x64.tar.bz2)  
 * [Windows 32-bit: Qt 5.9.9, mingw32-gcc10, Portable build (bz2), Windows 7 sp1 or later recommended](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-5.9.9-mingw-gcc10-x86.tar.bz2)  
 * [Windows 32-bit: Qt 4.8.7, msvc2019, Portable build (bz2), Windows 7 sp1 or later recommended](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-Qt-4.8.7-msvc-16.7.6-x86.tar.bz2)  
