@@ -4,7 +4,7 @@
 
 Date: ***10 November 2020*** 
 
-* [Download 64-bit Ubuntu-20.04 Portable](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A16_20201111/GoldenDict-OCR-ubuntu-20.04-x64-20201105.tar.gz)
+* [Download 64-bit Ubuntu-20.04 Portable](https://github.com/nonwill/nwDeployed/releases/download/GoldenDict%2B%2BOCR_2A18_20201122/GoldenDict-OCR-ubuntu-20.04-x64-20201105-1.tar.gz)
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations, includes QT lib.  
 Optional: If you need to support all/other ocr languages, extra/full language-pack of the ocr-engine is needed and the data-path which ocr-engine used to load language data should be reset to your language-pack dir --- download and Install/unpack OCR libraries, open GoldenDIct's **Preference** dialog and swich to the page of **OCR Popup**, select an OCR-Engine  and set the data path by clicking the button next to the Engines' List, then select module language(s) for the engine: 
