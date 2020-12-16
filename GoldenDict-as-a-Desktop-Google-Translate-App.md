@@ -1,4 +1,4 @@
-1. Install latest *GoldenDict* - https://github.com/goldendict/goldendict/wiki
+1. Install latest *GoldenDict*;
 2. Download *GT-bash-client* [`master`](https://github.com/OPHoperHPO/GT-bash-client) branch as ZIP and unzip `translate.sh` file into any regular folder (I would recommend to use default *GoldenDict* dictionaries folder); 
 3. Launch *GoldenDict*;
 4. Go to menu *"Edit > Dictionaries..."*;
