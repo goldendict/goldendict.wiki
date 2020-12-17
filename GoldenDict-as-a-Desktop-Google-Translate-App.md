@@ -1,5 +1,10 @@
 1. Install latest *GoldenDict*;
-2. Download *GT-bash-client* [`master`](https://github.com/OPHoperHPO/GT-bash-client) branch as ZIP and unzip `translate.sh` file into any regular folder (I would recommend to use default *GoldenDict* dictionaries folder); 
+2. Download *GT-bash-client* [`master`](https://github.com/OPHoperHPO/GT-bash-client) branch as ZIP and unzip `translate.sh` file into any regular folder;
+
+> **NOTE:** Seems like GoldenDict **from-time-to-time** can't use `bash` command if Shell-file path directed to "hidden" folder (with "dot" character in folder name: `../.goldendict/)
+>
+> To avoid this always place `translate.sh` only in "visible" folders (without "dots" in folder names): `/user/<username>/dotfiles/translate.sh`
+
 3. Launch *GoldenDict*;
 4. Go to menu *"Edit > Dictionaries..."*;
 5. On "Dictionaries" window go to tab *"Sources > Program"* and click <kbd>Add...</kbd> button;
@@ -20,11 +25,3 @@ If you need few directions (`ja > en` and `en > fr`, etc.) just repeat steps abo
 Also, now you could use *"Scan Popup"* function to translate in any external program (web browser, text editor, book reader, etc) — just select word/text string and hit <kbd>CTRL</kbd>+<kbd>C</kbd>+<kbd>C</kbd> shortcut (or set custom hotkey shortcut in *GoldenDict* preferences).
 
 ![pic.2](https://i.imgur.com/6Tl1odV.png)
-
-> **NOTE:** Seems like GoldenDict **from-time-to-time** can't use `bash` command if Shell-file path directed to "hidden" folder (with "dot" character in folder name: `../.goldendict/)
->
-> - Wrong: `/user/<username>/.goldendict/dicts/translate.sh`
->
-> To avoid this always place `translate.sh` only in "visible" folders (without "dots" in folder names)
->
-> - Good: `/user/<username>/dotfiles/translate.sh`
