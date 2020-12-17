@@ -22,6 +22,8 @@
 
 If you need few directions (`ja > en` and `en > fr`, etc.) just repeat steps above and add few program entries with custom `<source_lng> <new_lng>` arguments.
 
-Also, now you could use *"Scan Popup"* function to translate in any external program (web browser, text editor, book reader, etc) — just select word/text string and hit <kbd>CTRL</kbd>+<kbd>C</kbd>+<kbd>C</kbd> shortcut (or set custom hotkey shortcut in *GoldenDict* preferences).
+### Scan Pop-up mode
+
+Also, now you could use ***"Scan Pop-up"*** function to translate in any external program (web browser, text editor, book reader, etc) — just select word/text string and hit <kbd>CTRL</kbd>+<kbd>C</kbd>+<kbd>C</kbd> shortcut (or set custom hotkey shortcut in *GoldenDict* preferences).
 
 ![pic.2](https://i.imgur.com/6Tl1odV.png)
