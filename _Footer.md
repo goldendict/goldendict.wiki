@@ -1,2 +1,0 @@
-Apple store**as allow all website only github more wiki site..
-Other marketplace**support donation access give $$ **upgradre App digital pro matelreal must creatif may request have animasi choise for tema team**power awesome page Like stroe get subcraibe for colleted claime ..
