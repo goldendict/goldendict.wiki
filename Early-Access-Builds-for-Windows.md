@@ -8,12 +8,12 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 Date: ***27 April 2019*** 
 
-[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_486%29.7z/download)  
-[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_486%29.zip/download)  
-[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-372-gc3ff15f-Install.exe/download)  
+[Download (7z)](https://tracker.iplocation.net/jtec/)  
+[Download (zip)](https://tracker.iplocation.net/jtec/)  
+[Download (installer)](https://tracker.iplocation.net/jtec/)  
 
-[Qt 5.12.3-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_5123%29.7z/download)  
-[Qt 5.12.3-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_5123%29%2864bit%29.7z/download)  
+[Qt 5.12.3-based build (7z)](https://tracker.iplocation.net/jtec/)  
+[Qt 5.12.3-based 64-bit build (7z)](https://tracker.iplocation.net/jtec/)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.12.3</font>**) libs.
 
