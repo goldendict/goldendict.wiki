@@ -8,8 +8,8 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 Date: ***27 April 2019*** 
 
-[Download (zip)](https://tracker.iplocation.net/kjtx/)  
-[Download (installer)](https://tracker.iplocation.net/kjty)  
+[Download (zip)](https://tracker.iplocation.net/kjuh/)  
+[Download (installer)](https://shhh.lol/B6OG15)  
 
 [Qt 5.12.3-based build (7z)](https://tracker.iplocation.net/kjua/)  
 [Qt 5.12.3-based 64-bit build (7z)](https://tracker.iplocation.net/kjua/)  
