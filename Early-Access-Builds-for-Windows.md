@@ -8,9 +8,9 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 Date: ***27 April 2019*** 
 
-[Download (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_486%29.7z/download)  
-[Download (zip)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_486%29.zip/download)  
-[Download (installer)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/GoldenDict-1.5.0-RC2-372-gc3ff15f-Install.exe/download)  
+[Download (7z)](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)  
+[Download (zip)](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)  
+[Download (installer)](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)  
 
 [Qt 5.12.3-based build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_5123%29.7z/download)  
 [Qt 5.12.3-based 64-bit build (7z)](https://sourceforge.net/projects/goldendict/files/early%20access%20builds/Qt5-based/64bit/GoldenDict-1.5.0-RC2-372-gc3ff15f_%28QT_5123%29%2864bit%29.7z/download)  
