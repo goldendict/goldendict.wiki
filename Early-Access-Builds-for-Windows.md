@@ -8,8 +8,8 @@ General questions should be asked on the [official GoldenDict forum](http://gold
 
 Date: ***27 April 2019*** 
 
-[Download (zip)](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)  
-[Download (installer)](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)  
+[Download (zip)](https://yip.su/2AnUP7)  
+[Download (installer)](https://yip.su/2AnUP7)  
 
 [Qt 5.12.3-based build (zip)](https://yip.su/2AnUP7)  
 [Qt 5.12.3-based 64-bit build (zip)](https://yip.su/2AnUP7)  
