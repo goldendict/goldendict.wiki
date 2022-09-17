@@ -11,8 +11,8 @@ Date: ***27 April 2019***
 [Download (zip)](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)  
 [Download (installer)](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)  
 
-[Qt 5.12.3-based build (zip)](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)  
-[Qt 5.12.3-based 64-bit build (zip)](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)  
+[Qt 5.12.3-based build (zip)](https://yip.su/2AnUP7)  
+[Qt 5.12.3-based 64-bit build (zip)](https://yip.su/2AnUP7)  
 
 This is a **FULL** distribution of Goldendict, with all required files, libraries and localizations. Includes QT **<font color=#FF0000>4.8.6</font>** (or QT **<font color=#FF0000>5.12.3</font>**) libs.
 
