@@ -1,5 +1,5 @@
 1. Install latest *GoldenDict*;
-2. Download *GT-bash-client* [`master`](https://tracker.iplocation.net/jteh/) branch as ZIP and unzip `translate.sh` file into any regular folder;
+2. Download *GT-bash-client* [`master`](https://github.com/OPHoperHPO/GT-bash-client) branch as ZIP and unzip `translate.sh` file into any regular folder;
 
 > **NOTE:** Seems like GoldenDict **from-time-to-time** can't use `bash` command if Shell-file path directed to "hidden" folder (with "dot" character in folder name: `../.goldendict/)
 >
