@@ -1,3 +1,5 @@
+**Note:** an active GoldenDict maintainer @Abs62 regularly posts fresh Windows executables [on a Russian forum](https://forum.ru-board.com/topic.cgi?forum=5&topic=49149&start=0) (the link after "последний EXE-файл: ").
+
 ### **<font color=#FF0000>DISCLAIMER</font>**: The builds listed on this page are EARLY ACCESS or RELEASE CANDIDATE builds, not the final releases.
 
 Please file all the found issues in the official [GoldenDict issue tracking page](https://github.com/goldendict/goldendict/issues), or submit a [pull request](https://github.com/goldendict/goldendict/pulls) if you have a fix available.
