@@ -11,21 +11,20 @@
 1. Open *GoldenDict* menu "Help → Configuration folder". A new folder will open with a path like this:
   - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\`
   - for Linux — `/home/<account_name>/.goldendict/`
-2. Drag file `qt-style.css` into this folder.
-3. Then go to the sub-folder `styles`:
+2. Then go to the sub-folder `styles`:
   - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\styles\`
   - for Linux — `/home/<account_name>/.goldendict/styles/`
-4. Create here a new folder and name it `dark-theme` (or whatever you like):
+3. Create here a new folder and name it `dark-theme` (or whatever you like):
   - for Windows — `C:\Users\<account_name>\Application Data\GoldenDict\styles\dark-theme\`
   - for Linux — `/home/<account_name>/.goldendict/styles/dark-theme/`
-5. Put the `article-style.css` into this newly created folder.
-6. Open *GoldenDict* menu "Preferences... → Interface":
+4. Put the files `qt-style.css` and `article-style.css` into this newly created folder.
+5. Open *GoldenDict* menu "Preferences... → Interface":
   - set "Add-on style" to `dark-theme`;
   - set "Display style" to `Default`.
-7. Save preferences.
-8. If you use Linux, you also should enable some dark style for desktop via "Settings → Appearance" (depend on each Linux distributive). For example, enable `Blackbird` style for Linux desktop:
+6. Save preferences.
+7. If you use Linux, you also should enable some dark style for desktop via "Settings → Appearance" (depend on each Linux distributive). For example, enable `Blackbird` style for Linux desktop:
   - https://github.com/shimmerproject/Blackbird
-9. Relaunch *GoldenDict* to take effect! 🎉
+8. Relaunch *GoldenDict* to take effect! 🎉
 
 # [Optional] Arc Dark Theme
 
