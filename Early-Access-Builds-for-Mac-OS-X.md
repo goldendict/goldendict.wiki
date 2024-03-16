@@ -4,6 +4,15 @@ Please file all the found issues in the official [GoldenDict issue tracking page
 
 General questions should be asked on the [official GoldenDict forum](http://goldendict.org/forum/).
 
+## **1.5.0-RELEASE (unofficial builds)**
+
+Date: ***17 March 2024***  
+
+Reasonably recent macOS builds by @yozhic [can be found here](https://github.com/yozhic/goldendict-macos-builds/). They come in two flavors:  
+- *goldendict-mac-adapted* (recommended) — includes additional display styles as well as a number of macOS-specific UI tweaks and enhancements  
+- *goldendict-master* — just the master branch with no alterations whatsoever  
+
+
 ## **1.5.0-RC2-372-gc3ff15f**
 
 Date: ***27 April 2019*** 
